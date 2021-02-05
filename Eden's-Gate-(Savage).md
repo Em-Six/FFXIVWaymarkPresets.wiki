@@ -18,7 +18,7 @@ Needs adding
 ## Eden's Gate: Sepulture (Savage)
 ### Uptime Boulders + Uptime Gaols
 ```json
-{"Name":"Uptime Boulders","MapID":690,"A":{"X":90.0,"Y":0.0,"Z":95.0,"ID":0,"Active":true},"B":{"X":110.0,"Y":0.0,"Z":95.0,"ID":1,"Active":true},"C":{"X":0.0,"Y":0.0,"Z":0.0,"ID":2,"Active":false},"D":{"X":120.0,"Y":0.0,"Z":80.0,"ID":3,"Active":true},"One":{"X":100.0,"Y":0.0,"Z":85.0,"ID":4,"Active":true},"Two":{"X":100.0,"Y":0.0,"Z":115.0,"ID":5,"Active":true},"Three":{"X":100.0,"Y":0.0,"Z":102.0,"ID":6,"Active":true},"Four":{"X":80.0,"Y":0.0,"Z":80.0,"ID":7,"Active":true}}
+{"Name":"Uptime Boulders","MapID":690,"A":{"X":90.0,"Y":0.0,"Z":95.0,"ID":0,"Active":true},"B":{"X":110.0,"Y":0.0,"Z":95.0,"ID":1,"Active":true},"C":{"X":0.0,"Y":0.0,"Z":0.0,"ID":2,"Active":false},"D":{"X":120.0,"Y":0.0,"Z":80.0,"ID":3,"Active":true},"One":{"X":100.0,"Y":0.0,"Z":85.0,"ID":4,"Active":false},"Two":{"X":100.0,"Y":0.0,"Z":115.0,"ID":5,"Active":true},"Three":{"X":100.0,"Y":0.0,"Z":102.0,"ID":6,"Active":true},"Four":{"X":80.0,"Y":0.0,"Z":80.0,"ID":7,"Active":true}}
 ```
 
-![](https://i.imgur.com/PTzMYhk.png)
+![](https://i.imgur.com/OWRuSBW.png)
