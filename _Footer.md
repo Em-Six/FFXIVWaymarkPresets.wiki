@@ -2,10 +2,10 @@
 If there is already a header for the duty in the associated section, please ignore the first line of the template and add the rest somewhere under the duty header.
 
 `````
-## Duty Name
-### Preset Name
+## DUTY NAME
+### PRESET NAME
 ```json
-preset goes here
+PRESET GOES HERE
 ```
 
 ![](IMAGE URL HERE)
