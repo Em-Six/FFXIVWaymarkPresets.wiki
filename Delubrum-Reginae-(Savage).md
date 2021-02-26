@@ -31,7 +31,7 @@
 {"Name":"DR Boss 5 - Trinity Avowed","MapID":761,"A":{"X":-271.985,"Y":-182.0,"Z":-110.188,"ID":0,"Active":true},"B":{"X":-244.375,"Y":-182.0,"Z":-81.975,"ID":1,"Active":true},"C":{"X":-271.558,"Y":-182.0,"Z":-54.561,"ID":2,"Active":true},"D":{"X":-299.382,"Y":-182.0,"Z":-81.769,"ID":3,"Active":true},"One":{"X":-272.315,"Y":-182.0,"Z":-93.05,"ID":4,"Active":true},"Two":{"X":-271.912,"Y":-182.0,"Z":-82.026,"ID":5,"Active":true},"Three":{"X":-281.89,"Y":-182.0,"Z":-81.153,"ID":6,"Active":true},"Four":{"X":-282.421,"Y":-182.0,"Z":-93.274,"ID":7,"Active":true}}
 ```
 
-![](IMAGE URL HERE)
+![](https://i.imgur.com/r1YA6zP.png)
 
 ### Stygimoloch Lord
 ```json
