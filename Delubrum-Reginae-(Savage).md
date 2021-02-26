@@ -35,10 +35,10 @@
 
 ### Stygimoloch Lord
 ```json
-{"Name":"DR Boss 6 - Stygimoloch Lord","MapID":761,"A":{"X":-416.064,"Y":-191.0,"Z":-201.498,"ID":0,"Active":true},"B":{"X":-398.836,"Y":-191.0,"Z":-184.869,"ID":1,"Active":true},"C":{"X":-416.025,"Y":-191.0,"Z":-166.85,"ID":2,"Active":true},"D":{"X":-433.186,"Y":-191.0,"Z":-184.104,"ID":3,"Active":true},"One":{"X":-402.139,"Y":-191.0,"Z":-204.774,"ID":4,"Active":true},"Two":{"X":-398.799,"Y":-191.0,"Z":-166.911,"ID":5,"Active":true},"Three":{"X":-433.546,"Y":-191.0,"Z":-167.038,"ID":6,"Active":true},"Four":{"X":-433.359,"Y":-191.0,"Z":-201.309,"ID":7,"Active":true}}
+{"Name":"DR Boss 6 - Stygimoloch Lord","MapID":761,"A":{"X":-416.064,"Y":-191.0,"Z":-201.498,"ID":0,"Active":true},"B":{"X":-398.836,"Y":-191.0,"Z":-184.869,"ID":1,"Active":true},"C":{"X":-416.025,"Y":-191.0,"Z":-166.85,"ID":2,"Active":true},"D":{"X":-433.186,"Y":-191.0,"Z":-184.104,"ID":3,"Active":true},"One":{"X":-399.244,"Y":-191.0,"Z":-200.801,"ID":4,"Active":true},"Two":{"X":-398.799,"Y":-191.0,"Z":-166.911,"ID":5,"Active":true},"Three":{"X":-433.546,"Y":-191.0,"Z":-167.038,"ID":6,"Active":true},"Four":{"X":-433.359,"Y":-191.0,"Z":-201.309,"ID":7,"Active":true}}
 ```
 
-![](IMAGE URL HERE)
+![](https://i.imgur.com/xrd7dRi.png)
 
 ### The Queen
 
