@@ -3,28 +3,28 @@
 {"Name":"DR Boss 1 - Trinity Seeker","MapID":761,"A":{"X":0.0,"Y":7.999,"Z":257.0,"ID":0,"Active":true},"B":{"X":20.0,"Y":8.0,"Z":277.0,"ID":1,"Active":true},"C":{"X":0.0,"Y":7.999,"Z":297.0,"ID":2,"Active":true},"D":{"X":-20.0,"Y":8.0,"Z":277.0,"ID":3,"Active":true},"One":{"X":10.679,"Y":8.0,"Z":266.682,"ID":4,"Active":true},"Two":{"X":11.303,"Y":8.0,"Z":289.146,"ID":5,"Active":true},"Three":{"X":-11.289,"Y":7.999,"Z":289.372,"ID":6,"Active":true},"Four":{"X":-11.123,"Y":8.0,"Z":266.472,"ID":7,"Active":true}}
 ```
 
-![](IMAGE URL HERE) PENDING
+![](https://i.imgur.com/RbUixSN.png) PENDING
 
 ### Dahu
 ```json
 {"Name":"DR Boss 2 - Dahu","MapID":761,"A":{"X":81.878,"Y":11.999,"Z":128.248,"ID":0,"Active":true},"B":{"X":90.955,"Y":11.999,"Z":138.204,"ID":1,"Active":true},"C":{"X":81.952,"Y":12.0,"Z":147.102,"ID":2,"Active":true},"D":{"X":73.12,"Y":12.0,"Z":138.019,"ID":3,"Active":true},"One":{"X":65.0,"Y":12.0,"Z":115.0,"ID":4,"Active":true},"Two":{"X":100.0,"Y":12.0,"Z":115.0,"ID":5,"Active":true},"Three":{"X":100.0,"Y":12.0,"Z":160.0,"ID":6,"Active":true},"Four":{"X":65.0,"Y":12.0,"Z":160.0,"ID":7,"Active":true}}
 ```
 
-![](IMAGE URL HERE)
+![](https://i.imgur.com/eLPWqox.png)
 
 ### The Queen's Guard
 ```json
 {"Name":"DR Boss 3 - The Queen's Guard","MapID":761,"A":{"X":243.994,"Y":-86.0,"Z":-178.316,"ID":0,"Active":true},"B":{"X":260.219,"Y":-86.0,"Z":-162.193,"ID":1,"Active":true},"C":{"X":243.999,"Y":-86.0,"Z":-145.901,"ID":2,"Active":true},"D":{"X":227.758,"Y":-86.0,"Z":-162.078,"ID":3,"Active":true},"One":{"X":252.568,"Y":-86.0,"Z":-176.018,"ID":4,"Active":true},"Two":{"X":254.362,"Y":-86.0,"Z":-149.641,"ID":5,"Active":true},"Three":{"X":233.765,"Y":-86.0,"Z":-149.532,"ID":6,"Active":true},"Four":{"X":232.433,"Y":-86.0,"Z":-173.819,"ID":7,"Active":true}}
 ```
 
-![](IMAGE URL HERE)
+![](https://i.imgur.com/vKA5tF4.png)
 
 ### Bozjan Phantom
 ```json
 {"Name":"DR Boss 4 - Bozjan Phantom","MapID":761,"A":{"X":183.74,"Y":-96.999,"Z":-388.0,"ID":0,"Active":true},"B":{"X":195.923,"Y":-96.999,"Z":-388.0,"ID":1,"Active":true},"C":{"X":207.897,"Y":-96.999,"Z":-388.0,"ID":2,"Active":true},"D":{"X":220.006,"Y":-96.999,"Z":-388.0,"ID":3,"Active":true},"One":{"X":183.82,"Y":-96.999,"Z":-347.0,"ID":4,"Active":true},"Two":{"X":195.98,"Y":-96.999,"Z":-347.0,"ID":5,"Active":true},"Three":{"X":208.042,"Y":-96.999,"Z":-347.0,"ID":6,"Active":true},"Four":{"X":220.1,"Y":-96.999,"Z":-347.0,"ID":7,"Active":true}}
 ```
 
-![](IMAGE URL HERE)
+![](https://i.imgur.com/zBEza3a.png)
 
 ### Trinity Avowed
 ```json
