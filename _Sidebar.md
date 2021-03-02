@@ -1,6 +1,7 @@
 ### Multiple Expansions
 * [Ultimates](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Ultimates)
 ### Shadowbringers
+* [Delubrum Reginae (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Delubrum-Reginae-(Savage))
 * [Eden's Promise (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Eden's-Promise-(Savage))
 * [Eden's Verse (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Eden's-Verse-(Savage))
 * [Eden's Gate (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Eden's-Gate-(Savage))
