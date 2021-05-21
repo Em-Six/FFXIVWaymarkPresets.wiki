@@ -46,3 +46,10 @@ For the use with the following strat: https://docs.google.com/presentation/d/1Zl
 ```
 
 ![](https://i.imgur.com/nE0ja1N.png)
+
+### Full Uptime Lions
+Showcased in Xeno's video (North west small lion PoV): https://youtu.be/k9I_TCeHiv0
+```json
+{"Name":"Full Uptime Lions","MapID":759,"A":{"X":-5.808,"Y":75.0,"Z":-83.975,"ID":0,"Active":true},"B":{"X":-5.827,"Y":75.0,"Z":-65.866,"ID":1,"Active":true},"C":{"X":9.122,"Y":75.0,"Z":-57.713,"ID":2,"Active":true},"D":{"X":9.235,"Y":75.0,"Z":-92.303,"ID":3,"Active":true},"One":{"X":-2.78,"Y":75.0,"Z":-77.789,"ID":4,"Active":true},"Two":{"X":6.525,"Y":75.0,"Z":-83.392,"ID":5,"Active":true},"Three":{"X":6.331,"Y":75.0,"Z":-66.628,"ID":6,"Active":true},"Four":{"X":-2.878,"Y":75.0,"Z":-72.077,"ID":7,"Active":true}}```
+
+![](https://i.imgur.com/uP1AZXv.png)
