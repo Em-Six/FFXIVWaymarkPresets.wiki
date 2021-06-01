@@ -6,6 +6,16 @@
 
 ![](https://i.imgur.com/QB9mw51.png)
 
+### Neurolinks + Static divebombs + Mid marker
+Static P2 divebomb markers explained: https://www.reddit.com/r/ffxiv/comments/f6fqho/ucob_waymarkless_nael_strat/
+
+From Battle Litany#3045 in Ultimate Pug Raiding server: Place divebombs on A, B & C. The 2nd dive player (B) should wait one hypernova and move clockwise into B to place the dive as the 2nd hypernova fires.<br> If the first 2 dragons spawn so that the 2nd dragon is at 6 o'clock, the 2nd/B player should instead place their dive clockwise of the second dragon around ~7 o'clock (Rare pattern and only kills this one player should they place it on the B marker)
+```json
+{"Name":"Neurolinks + Static divebombs + Mid marker","MapID":280,"A":{"X":19.003,"Y":0.0,"Z":-9.424,"ID":0,"Active":true},"B":{"X":7.496,"Y":0.0,"Z":19.076,"ID":1,"Active":true},"C":{"X":-18.062,"Y":0.0,"Z":10.083,"ID":2,"Active":true},"D":{"X":0.0,"Y":0.0,"Z":0.0,"ID":3,"Active":false},"One":{"X":-0.07,"Y":0.0,"Z":-8.879,"ID":4,"Active":true},"Two":{"X":7.213,"Y":0.0,"Z":6.241,"ID":5,"Active":true},"Three":{"X":-7.535,"Y":0.0,"Z":5.627,"ID":6,"Active":true},"Four":{"X":-0.037,"Y":0.0,"Z":-0.346,"ID":7,"Active":true}}
+```
+
+![](https://i.imgur.com/blvQ4k8.png)
+
 ## The Weapon's Refrain
 ### Titan Goal Positions + Primal Roulette Positions
 ```json
