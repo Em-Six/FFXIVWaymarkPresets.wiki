@@ -26,6 +26,9 @@ From Battle Litany#3045 in Ultimate Pug Raiding server: Place divebombs on A, B 
 
 ## The Epic of Alexander
 ### Cardinal/Intercardinal + Almighty Judgment box
+
+B, C and 3 are placed for the ["Box Strat"](https://i.imgur.com/Zh1FpQw.png) used in basically every Almighty Judgement strat, we opted to leave the middle free and just call it mid since it's easy enough to locate the middle of the arena without having to waste a waymark.
+
 ```json
 {"Name":"Standard + Almighty","MapID":694,"A":{"X":100.0,"Y":0.0,"Z":88.0,"ID":0,"Active":true},"B":{"X":108.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":108.0,"ID":2,"Active":true},"D":{"X":88.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":90.0,"Y":0.0,"Z":90.0,"ID":4,"Active":true},"Two":{"X":108.0,"Y":0.0,"Z":90.0,"ID":5,"Active":true},"Three":{"X":108.0,"Y":0.0,"Z":108.0,"ID":6,"Active":true},"Four":{"X":91.0,"Y":0.0,"Z":108.0,"ID":7,"Active":true}}
 ```
