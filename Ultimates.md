@@ -14,6 +14,8 @@ From Battle Litany#3045 in Ultimate Pug Raiding server: Place divebombs on A, B 
 {"Name":"Neurolinks + Static divebombs + Mid marker","MapID":280,"A":{"X":19.003,"Y":0.0,"Z":-9.424,"ID":0,"Active":true},"B":{"X":7.496,"Y":0.0,"Z":19.076,"ID":1,"Active":true},"C":{"X":-18.062,"Y":0.0,"Z":10.083,"ID":2,"Active":true},"D":{"X":0.0,"Y":0.0,"Z":0.0,"ID":3,"Active":false},"One":{"X":-0.07,"Y":0.0,"Z":-8.879,"ID":4,"Active":true},"Two":{"X":7.213,"Y":0.0,"Z":6.241,"ID":5,"Active":true},"Three":{"X":-7.535,"Y":0.0,"Z":5.627,"ID":6,"Active":true},"Four":{"X":-0.037,"Y":0.0,"Z":-0.346,"ID":7,"Active":true}}
 ```
 
+![](https://i.imgur.com/5FOhDLy.png)
+
 ### Neurolinks (Flipped triangle) + Static divebombs + Mid stack point
 Same as the above, with flipped neurolink positions in case your group is more used to that placement
 ```json
