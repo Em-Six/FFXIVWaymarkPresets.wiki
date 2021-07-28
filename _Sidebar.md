@@ -1,4 +1,5 @@
 ### Multiple Expansions
+* [Sigmascape (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Sigmascape-(Savage))
 * [Ultimates](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Ultimates)
 ### Shadowbringers
 * [Delubrum Reginae (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Delubrum-Reginae-(Savage))
