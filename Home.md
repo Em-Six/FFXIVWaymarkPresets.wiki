@@ -11,5 +11,5 @@ Please be aware that of course, there are many different strats for every fight 
 * [Eden's Verse (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Eden's-Verse-(Savage))
 * [Eden's Gate (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Eden's-Gate-(Savage))
 * [Extremes](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Shadowbringers-Extremes)
-###Stormblood
+### Stormblood
 * [Sigmascape (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Sigmascape-(Savage))
