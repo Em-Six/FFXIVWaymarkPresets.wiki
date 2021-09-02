@@ -16,10 +16,10 @@
 
 ### Phase 2 Swords
 ```json
-{"Name":"P2 Waymarks","MapID":763,"A":{"X":0.0,"Y":0.0,"Z":0.0,"ID":0,"Active":false},"B":{"X":118.458,"Y":0.0,"Z":109.781,"ID":1,"Active":true},"C":{"X":87.198,"Y":0.0,"Z":118.372,"ID":2,"Active":true},"D":{"X":81.6,"Y":0.0,"Z":91.442,"ID":3,"Active":true},"One":{"X":113.53,"Y":0.0,"Z":81.587,"ID":4,"Active":true},"Two":{"X":118.216,"Y":0.0,"Z":112.555,"ID":5,"Active":true},"Three":{"X":90.539,"Y":0.0,"Z":118.514,"ID":6,"Active":true},"Four":{"X":81.509,"Y":0.0,"Z":87.705,"ID":7,"Active":true}}
+{"Name":"P2 Waymarks","MapID":763,"A":{"X":110.763367,"Y":1.0,"Z":81.60004,"ID":0,"Active":true},"B":{"X":118.458,"Y":0.0,"Z":109.781,"ID":1,"Active":true},"C":{"X":87.198,"Y":0.0,"Z":118.372,"ID":2,"Active":true},"D":{"X":81.6,"Y":0.0,"Z":91.442,"ID":3,"Active":true},"One":{"X":113.53,"Y":0.0,"Z":81.587,"ID":4,"Active":true},"Two":{"X":118.216,"Y":0.0,"Z":112.555,"ID":5,"Active":true},"Three":{"X":90.539,"Y":0.0,"Z":118.514,"ID":6,"Active":true},"Four":{"X":81.509,"Y":0.0,"Z":87.705,"ID":7,"Active":true}}
 ```
 
-![](https://i.imgur.com/SIB7Ocv.png)
+![](https://i.imgur.com/yUlhuan.png)
 
 ## Seat of Sacrifice (Extreme)
 ### Role Groups + Meteor Markers
