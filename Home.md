@@ -1,4 +1,3 @@
-**Under construction.**
 
 All presets here are for use with [PunishedPineapple's Waymark Preset Plugin](https://github.com/PunishedPineapple/WaymarkPresetPlugin), which uses [goat's FFXIV Quick Launcher](https://github.com/goatcorp/FFXIVQuickLauncher).
 
