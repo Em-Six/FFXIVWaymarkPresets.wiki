@@ -13,6 +13,13 @@
 
 ![](https://i.imgur.com/80OJWrL.png)
 
+### Mith-Shara Brambles
+```json
+{"Name":"Mith-Shara Brambles","MapID":750,"A":{"X":100.215,"Y":0.0,"Z":81.443,"ID":0,"Active":true},"B":{"X":118.485,"Y":0.0,"Z":100.086,"ID":1,"Active":true},"C":{"X":100.082,"Y":0.0,"Z":118.756,"ID":2,"Active":true},"D":{"X":81.368,"Y":0.0,"Z":99.878,"ID":3,"Active":true},"One":{"X":93.382,"Y":0.0,"Z":93.187,"ID":4,"Active":true},"Two":{"X":106.922,"Y":0.0,"Z":93.326,"ID":5,"Active":true},"Three":{"X":106.822,"Y":0.0,"Z":106.84,"ID":6,"Active":true},"Four":{"X":93.407,"Y":0.0,"Z":106.493,"ID":7,"Active":true}}
+```
+
+![](https://i.imgur.com/Ewvcaue.png)
+
 ## Eden's Promise: Litany (Savage)
 ### Protean Position Waymarkers
 ```json
