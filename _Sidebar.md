@@ -1,5 +1,7 @@
 ### Multiple Expansions
 * [Ultimates](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Ultimates)
+### Endwalker
+* [Extremes](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Endwalker-Extremes)
 ### Shadowbringers
 * [Delubrum Reginae (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Delubrum-Reginae-(Savage))
 * [Eden's Promise (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Eden's-Promise-(Savage))
