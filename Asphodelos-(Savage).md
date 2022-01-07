@@ -22,7 +22,15 @@
 
 ![](https://i.imgur.com/yIoIjUT.png)
 
-## Asphodelos: The Fourth Circle (Savage)
+## Asphodelos: The Fourth Circle (Savage) - Hesperos Phase 1
+### PRESET NAME
+```json
+{"Name":"Standard","MapID":801,"A":{"X":100.0,"Y":0.0,"Z":82.0,"ID":0,"Active":true},"B":{"X":118.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":118.0,"ID":2,"Active":true},"D":{"X":82.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":96.0,"Y":0.0,"Z":96.0,"ID":4,"Active":true},"Two":{"X":104.0,"Y":0.0,"Z":96.0,"ID":5,"Active":true},"Three":{"X":104.0,"Y":0.0,"Z":104.0,"ID":6,"Active":true},"Four":{"X":96.0,"Y":0.0,"Z":104.0,"ID":7,"Active":true}}
+```
+
+![](https://cdn.discordapp.com/attachments/879017860687622144/929114458998079538/unknown.png)
+
+## Asphodelos: The Fourth Circle (Savage) - Hesperos Phase 2
 ### PRESET NAME
 ```json
 PRESET GOES HERE
