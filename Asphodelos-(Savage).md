@@ -6,6 +6,13 @@
 
 ![](https://i.imgur.com/75pN4zQ.png)
 
+### Chain Positions (JP)
+```json
+{"Name":"Chain Positions JP","MapID":809,"A":{"X":100.0,"Y":0.0,"Z":96.0,"ID":0,"Active":true},"B":{"X":104.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":104.0,"ID":2,"Active":true},"D":{"X":96.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":90.0,"Y":0.0,"Z":90.0,"ID":4,"Active":true},"Two":{"X":110.0,"Y":0.0,"Z":90.0,"ID":5,"Active":true},"Three":{"X":110.0,"Y":0.0,"Z":110.0,"ID":6,"Active":true},"Four":{"X":90.0,"Y":0.0,"Z":110.0,"ID":7,"Active":true}}
+```
+
+![](https://i.imgur.com/1zo0sll.png)
+
 ## Asphodelos: The Second Circle (Savage)
 ### Standard
 ```json
