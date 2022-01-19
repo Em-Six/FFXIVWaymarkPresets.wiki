@@ -14,6 +14,13 @@
 ![](https://i.imgur.com/1zo0sll.png)
 
 ## Asphodelos: The Second Circle (Savage)
+### Kampeos Harma positions
+```json
+{"Name":"Kampeos Harma","MapID":811,"A":{"X":87.5,"Y":0.5,"Z":87.5,"ID":0,"Active":true},"B":{"X":112.5,"Y":0.5,"Z":87.5,"ID":1,"Active":true},"C":{"X":112.5,"Y":0.5,"Z":112.5,"ID":2,"Active":true},"D":{"X":87.5,"Y":0.5,"Z":112.5,"ID":3,"Active":true},"One":{"X":100.0,"Y":0.0,"Z":90.0,"ID":4,"Active":true},"Two":{"X":110.0,"Y":0.0,"Z":100.0,"ID":5,"Active":true},"Three":{"X":100.0,"Y":0.0,"Z":110.0,"ID":6,"Active":true},"Four":{"X":90.0,"Y":0.0,"Z":100.0,"ID":7,"Active":true}}
+```
+
+![](https://i.imgur.com/DN1iLsM.png)
+
 ### Standard
 ```json
 {"Name":"Standard","MapID":811,"A":{"X":100.0,"Y":0.0,"Z":90.0,"ID":0,"Active":true},"B":{"X":110.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":110.0,"ID":2,"Active":true},"D":{"X":90.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":90.0,"Y":0.5,"Z":90.0,"ID":4,"Active":true},"Two":{"X":110.0,"Y":0.5,"Z":90.0,"ID":5,"Active":true},"Three":{"X":110.0,"Y":0.5,"Z":110.0,"ID":6,"Active":true},"Four":{"X":90.0,"Y":0.5,"Z":110.0,"ID":7,"Active":true}}
@@ -30,7 +37,7 @@
 ![](https://i.imgur.com/yIoIjUT.png)
 
 ## Asphodelos: The Fourth Circle (Savage) - Hesperos Phase 1
-### PRESET NAME
+### Standard
 ```json
 {"Name":"Standard","MapID":801,"A":{"X":100.0,"Y":0.0,"Z":82.0,"ID":0,"Active":true},"B":{"X":118.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":118.0,"ID":2,"Active":true},"D":{"X":82.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":96.0,"Y":0.0,"Z":96.0,"ID":4,"Active":true},"Two":{"X":104.0,"Y":0.0,"Z":96.0,"ID":5,"Active":true},"Three":{"X":104.0,"Y":0.0,"Z":104.0,"ID":6,"Active":true},"Four":{"X":96.0,"Y":0.0,"Z":104.0,"ID":7,"Active":true}}
 ```
