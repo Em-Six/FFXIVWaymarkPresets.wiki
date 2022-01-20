@@ -36,6 +36,13 @@
 
 ![](https://i.imgur.com/yIoIjUT.png)
 
+### Black & White Fires + Phase 2 Eyes + Elmo Party Stack
+```json
+{"Name":"Black & White Fires + Phase 2 Eyes + Elmo Party Stack","MapID":807,"A":{"X":99.994,"Y":0.0,"Z":80.964,"ID":0,"Active":true},"B":{"X":119.012,"Y":0.0,"Z":100.883,"ID":1,"Active":true},"C":{"X":95.614,"Y":0.0,"Z":90.339,"ID":2,"Active":true},"D":{"X":81.055,"Y":0.0,"Z":100.114,"ID":3,"Active":true},"One":{"X":100.024,"Y":0.0,"Z":93.634,"ID":4,"Active":true},"Two":{"X":106.207,"Y":0.0,"Z":99.949,"ID":5,"Active":true},"Three":{"X":99.941,"Y":0.0,"Z":106.02,"ID":6,"Active":true},"Four":{"X":93.954,"Y":0.0,"Z":100.023,"ID":7,"Active":true}}
+```
+
+![](image pending)
+
 ## Asphodelos: The Fourth Circle (Savage) - Hesperos Phase 1
 ### Standard
 ```json
