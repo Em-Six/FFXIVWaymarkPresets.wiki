@@ -58,3 +58,10 @@
 ```
 
 ![](https://cdn.discordapp.com/attachments/879017860687622144/929418635984908308/unknown.png)
+
+### Akanthai: Act 2 Melee Uptime
+For this strat: https://ff14.toolboxgaming.space/?id=538644459102461&preview=1
+```json
+{"Name":"Act 2 Uptime","MapID":801,"A":{"X":102.5,"Y":0.0,"Z":90.0,"ID":0,"Active":true},"B":{"X":110.0,"Y":0.0,"Z":102.5,"ID":1,"Active":true},"C":{"X":97.5,"Y":0.0,"Z":110.0,"ID":2,"Active":true},"D":{"X":90.0,"Y":0.0,"Z":97.5,"ID":3,"Active":true},"One":{"X":97.0,"Y":0.0,"Z":82.0,"ID":4,"Active":true},"Two":{"X":118.0,"Y":0.0,"Z":97.0,"ID":5,"Active":true},"Three":{"X":103.0,"Y":0.0,"Z":118.0,"ID":6,"Active":true},"Four":{"X":82.0,"Y":0.0,"Z":103.0,"ID":7,"Active":true}}
+```
+![](https://cdn.discordapp.com/attachments/879017860687622144/933847263590113300/unknown.png)
