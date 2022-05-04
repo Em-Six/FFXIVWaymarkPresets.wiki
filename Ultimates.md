@@ -52,3 +52,18 @@ B, C and 3 are placed for the ["Box Strat"](https://i.imgur.com/Zh1FpQw.png) use
 ```
 
 ![](https://i.imgur.com/N3X3SvU.png)
+
+##Dragonsong's Reprise
+### Phase 1 Knights
+```json
+{"Name":"P1","MapID":788,"A":{"X":110.309,"Y":0.0,"Z":106.038,"ID":0,"Active":true},"B":{"X":105.648,"Y":0.0,"Z":109.914,"ID":1,"Active":true},"C":{"X":94.044,"Y":0.0,"Z":110.043,"ID":2,"Active":true},"D":{"X":90.153,"Y":0.0,"Z":105.558,"ID":3,"Active":true},"One":{"X":90.111,"Y":0.0,"Z":94.176,"ID":4,"Active":true},"Two":{"X":94.48,"Y":0.0,"Z":89.728,"ID":5,"Active":true},"Three":{"X":105.983,"Y":0.0,"Z":90.038,"ID":6,"Active":true},"Four":{"X":110.488,"Y":0.0,"Z":93.605,"ID":7,"Active":true}}
+```
+
+![](https://i.imgur.com/pqHz22C.png)
+
+### Phase 2 Colors
+```json
+{"Name":"P2","MapID":788,"A":{"X":99.968,"Y":0.0,"Z":80.914,"ID":0,"Active":true},"B":{"X":113.487,"Y":0.0,"Z":86.449,"ID":1,"Active":true},"C":{"X":119.015,"Y":0.0,"Z":99.825,"ID":2,"Active":true},"D":{"X":113.772,"Y":0.0,"Z":113.724,"ID":3,"Active":true},"One":{"X":99.904,"Y":0.0,"Z":119.476,"ID":4,"Active":true},"Two":{"X":86.381,"Y":0.0,"Z":113.346,"ID":5,"Active":true},"Three":{"X":81.042,"Y":0.0,"Z":99.974,"ID":6,"Active":true},"Four":{"X":86.499,"Y":0.0,"Z":86.823,"ID":7,"Active":true}}
+```
+
+![](https://i.imgur.com/mfKM6BZ.png)
