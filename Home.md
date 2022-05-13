@@ -7,7 +7,7 @@ Please be aware that of course, there are many different strats for every fight 
 ### Multiple Expansions
 * [Ultimates](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Ultimates)
 ### Endwalker
-* [Ultima's Bane (Unreal)]https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Ultima's-Bane-(Unreal))
+* [Ultima's Bane (Unreal)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Ultima's-Bane-(Unreal))
 * [Asphodelos (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Asphodelos-(Savage))
 * [Extremes](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Endwalker-Extremes)
 
