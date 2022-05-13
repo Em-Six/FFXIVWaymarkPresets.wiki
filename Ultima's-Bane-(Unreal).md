@@ -1,5 +1,3 @@
-![](https://cdn.discordapp.com/attachments/448013774428045312/974533225768685588/unknown.png)
-
 ## Asphodelos: Ultima's Bane (Unreal) -
 ### Markers for entire fight
 ```json
