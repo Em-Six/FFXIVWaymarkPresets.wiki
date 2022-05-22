@@ -5,6 +5,12 @@
 ```
 ![](https://cdn.discordapp.com/attachments/966002215418490930/966002657594601502/unknown.png)
 
+### Fatalism points and Despair Unforgotten spread spots 
+```json
+{"Name":"The Minstrel's Ballad: Endsinger's Aria - AutoImported","MapID":846,"A":{"X":86.66,"Y":0.0,"Z":86.66,"ID":0,"Active":true},"B":{"X":113.44,"Y":0.0,"Z":86.66,"ID":1,"Active":true},"C":{"X":113.44,"Y":0.0,"Z":113.44,"ID":2,"Active":true},"D":{"X":86.0,"Y":0.0,"Z":113.44,"ID":3,"Active":true},"One":{"X":81.0,"Y":0.0,"Z":100.0,"ID":4,"Active":true},"Two":{"X":119.0,"Y":0.0,"Z":100.0,"ID":5,"Active":true},"Three":{"X":100.0,"Y":0.0,"Z":100.0,"ID":6,"Active":true},"Four":{"X":0.0,"Y":0.0,"Z":0.0,"ID":7,"Active":false}}
+```
+![](https://i.ibb.co/m6kJWSD/image.png)
+
 ## The Minstrel's Ballad: Zodiark's Fall
 ### Safespot for Snakes
 ```json
