@@ -12,6 +12,14 @@
 ```
 ![](https://i.imgur.com/kbbA11f.png)
 
+
+### Meteor sides & Snakes Safe A+C
+```json
+{"Name":"Meteor Sides/Snakes Safe AC","MapID":803,"A":{"X":99.822,"Y":0.0,"Z":90.874,"ID":0,"Active":true},"B":{"X":114.032,"Y":0.0,"Z":99.865,"ID":1,"Active":true},"C":{"X":100.052,"Y":0.0,"Z":108.917,"ID":2,"Active":true},"D":{"X":85.94,"Y":0.0,"Z":100.063,"ID":3,"Active":true},"One":{"X":85.937,"Y":0.0,"Z":86.226,"ID":4,"Active":true},"Two":{"X":114.033,"Y":0.0,"Z":86.083,"ID":5,"Active":true},"Three":{"X":114.362,"Y":0.0,"Z":114.027,"ID":6,"Active":true},"Four":{"X":85.764,"Y":0.0,"Z":113.929,"ID":7,"Active":true}}
+```
+
+![](https://i.ibb.co/bKsp5Y1/image.png)
+
 ### Meteors
 ```json
 {"Name":"Zodiark Meteors","MapID":803,"A":{"X":85.69,"Y":0.0,"Z":85.95,"ID":0,"Active":true},"B":{"X":114.041,"Y":0.0,"Z":86.011,"ID":1,"Active":true},"C":{"X":85.938,"Y":0.0,"Z":113.997,"ID":2,"Active":true},"D":{"X":114.05,"Y":0.0,"Z":114.012,"ID":3,"Active":true},"One":{"X":100.043,"Y":0.0,"Z":85.761,"ID":4,"Active":true},"Two":{"X":114.084,"Y":0.0,"Z":100.154,"ID":5,"Active":true},"Three":{"X":86.122,"Y":0.0,"Z":99.926,"ID":6,"Active":true},"Four":{"X":100.296,"Y":0.0,"Z":113.785,"ID":7,"Active":true}}
