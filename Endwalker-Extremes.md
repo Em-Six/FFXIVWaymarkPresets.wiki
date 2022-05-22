@@ -33,3 +33,10 @@
 ```
 
 ![](https://i.imgur.com/WjYvMNy.png)
+
+### Crystals & Water Safe spots
+```json
+{"Name":"Crystals/Water Stacks","MapID":791,"A":{"X":99.962,"Y":0.0,"Z":82.783,"ID":0,"Active":true},"B":{"X":88.39,"Y":0.0,"Z":88.175,"ID":1,"Active":true},"C":{"X":110.977,"Y":0.0,"Z":89.201,"ID":2,"Active":true},"D":{"X":99.918,"Y":0.0,"Z":116.854,"ID":3,"Active":true},"One":{"X":94.014,"Y":0.0,"Z":99.978,"ID":4,"Active":true},"Two":{"X":105.576,"Y":0.0,"Z":99.673,"ID":5,"Active":true},"Three":{"X":88.959,"Y":0.0,"Z":113.549,"ID":6,"Active":true},"Four":{"X":110.721,"Y":0.0,"Z":113.272,"ID":7,"Active":true}}
+```
+
+![](https://i.ibb.co/7p8V5hs/image.png)
