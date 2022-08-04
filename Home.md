@@ -6,8 +6,9 @@ All presets here are for use with [PunishedPineapple's Waymark Preset Plugin](ht
 Please be aware that of course, there are many different strats for every fight in the game and this collection contains only presets which either I have used, or have been asked to host. Contact Memento#2104 on Discord if you have a preset you want to share here.
 ### Multiple Expansions
 * [Ultimates](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Ultimates)
+* [Unreals](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Unreals)
+
 ### Endwalker
-* [Ultima's Bane (Unreal)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Ultima's-Bane-(Unreal))
 * [Asphodelos (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Asphodelos-(Savage))
 * [Extremes](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Endwalker-Extremes)
 
