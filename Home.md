@@ -9,6 +9,7 @@ Please be aware that of course, there are many different strats for every fight 
 * [Unreals](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Unreals)
 
 ### Endwalker
+* [Abyssos (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Abyssos-(Savage))
 * [Asphodelos (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Asphodelos-(Savage))
 * [Extremes](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Endwalker-Extremes)
 
