@@ -6,6 +6,13 @@
 
 ![](https://cdn.discordapp.com/attachments/940047985713242153/1012965494111883324/unknown.png)
 
+### Nukemalu (ぬけまる) 
+
+```json
+{"Name":"Hamukatsu","MapID":871,"A":{"X":100.0,"Y":0.0,"Z":85.0,"ID":0,"Active":true},"B":{"X":115.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":115.0,"ID":2,"Active":true},"D":{"X":85.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":107.5,"Y":0.0,"Z":92.5,"ID":4,"Active":true},"Two":{"X":0.0,"Y":0.0,"Z":0.0,"ID":5,"Active":false},"Three":{"X":92.5,"Y":0.0,"Z":107.5,"ID":6,"Active":true},"Four":{"X":0.0,"Y":0.0,"Z":0.0,"ID":7,"Active":false}}
+```
+![](https://media.discordapp.net/attachments/1013028326429970504/1013028470529458237/unknown.png)
+
 ## The Minstrel's Ballad: Endsinger's Aria
 ### Knockback Markers
 ```json
