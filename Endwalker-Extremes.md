@@ -13,6 +13,12 @@
 ```
 ![](https://media.discordapp.net/attachments/1013028326429970504/1013028470529458237/unknown.png)
 
+### Cardinal and Playstation Marks
+```json
+{"Name":"pf","MapID":871,"A":{"X":99.572,"Y":0.0,"Z":86.924,"ID":0,"Active":true},"B":{"X":110.94183,"Y":0.0,"Z":98.408,"ID":1,"Active":true},"C":{"X":100.44,"Y":0.0,"Z":111.594,"ID":2,"Active":true},"D":{"X":87.861,"Y":0.0,"Z":98.408,"ID":3,"Active":true},"One":{"X":104.087,"Y":0.0,"Z":94.996,"ID":4,"Active":true},"Two":{"X":103.753,"Y":0.0,"Z":104.604,"ID":5,"Active":true},"Three":{"X":95.14,"Y":0.0,"Z":104.234,"ID":6,"Active":true},"Four":{"X":95.18,"Y":0.0,"Z":94.735,"ID":7,"Active":true}}
+```
+![](https://cdn.discordapp.com/attachments/793940584888664095/1013512039714533507/unknown.png)
+
 ## The Minstrel's Ballad: Endsinger's Aria
 ### Knockback Markers
 ```json
