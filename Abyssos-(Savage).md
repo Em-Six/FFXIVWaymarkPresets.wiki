@@ -1,25 +1,25 @@
-## Abyssos: The First Circle (Savage)
+## Abyssos: The Fifth Circle (Savage)
 ### Placeholder Boss 1
 ```json
 placeholder
 ```
 ![](placeholder)
 
-## Abyssos: The Second Circle (Savage)
+## Abyssos: The Sixth Circle (Savage)
 ### Placeholder Boss 2
 ```json
 placeholder
 ```
 ![](placeholder)
 
-## Abyssos: The Third Circle (Savage)
+## Abyssos: The Seventh Circle (Savage)
 ### Placeholder Boss 3
 ```json
 placeholder
 ```
 ![](placeholder)
 
-## Abyssos: The Fourth Circle (Savage)
+## Abyssos: The Eighth Circle (Savage)
 ### Placeholder Boss 4
 ```json
 placeholder
