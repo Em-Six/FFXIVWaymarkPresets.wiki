@@ -21,9 +21,9 @@ placeholder
 ## Abyssos: The Seventh Circle (Savage)
 ### Placeholder Boss 3
 ```json
-placeholder
+{"Name":"Goku8","MapID":877,"A":{"X":114.49704,"Y":0.0,"Z":83.25,"ID":0,"Active":true},"B":{"X":121.75,"Y":0.0,"Z":87.4375,"ID":1,"Active":true},"C":{"X":121.75,"Y":0.0,"Z":95.8125,"ID":2,"Active":true},"D":{"X":114.49704,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":85.50296,"Y":0.0,"Z":83.25,"ID":4,"Active":true},"Two":{"X":78.25,"Y":0.0,"Z":87.4375,"ID":5,"Active":true},"Three":{"X":78.25,"Y":0.0,"Z":95.812,"ID":6,"Active":true},"Four":{"X":85.50296,"Y":0.0,"Z":100.0,"ID":7,"Active":true}}
 ```
-![](placeholder)
+![](https://imgur.com/ZlEs9xp.png)
 
 ## Abyssos: The Eighth Circle (Savage)
 ### Placeholder Boss 4
