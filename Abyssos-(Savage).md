@@ -12,11 +12,11 @@
 ![](https://cdn.discordapp.com/attachments/940047985713242153/1015072897452228628/unknown.png)
 
 ## Abyssos: The Sixth Circle (Savage)
-### Placeholder Boss 2
+### Box Setup -- good for calling quadrants
 ```json
-placeholder
+{"Name":"box","MapID":881,"A":{"X":100.071,"Y":0.0,"Z":90.053,"ID":0,"Active":true},"B":{"X":110.043,"Y":0.0,"Z":99.861,"ID":1,"Active":true},"C":{"X":99.954,"Y":0.0,"Z":110.023,"ID":2,"Active":true},"D":{"X":89.937,"Y":0.0,"Z":99.946,"ID":3,"Active":true},"One":{"X":109.937,"Y":0.0,"Z":90.068,"ID":4,"Active":true},"Two":{"X":109.992,"Y":0.0,"Z":109.859,"ID":5,"Active":true},"Three":{"X":89.9,"Y":0.0,"Z":109.926,"ID":6,"Active":true},"Four":{"X":89.969,"Y":0.0,"Z":90.134,"ID":7,"Active":true}}
 ```
-![](placeholder)
+![](https://cdn.discordapp.com/attachments/793940584888664095/1016077964657573888/unknown.png)
 
 ## Abyssos: The Seventh Circle (Savage)
 ### Placeholder Boss 3
