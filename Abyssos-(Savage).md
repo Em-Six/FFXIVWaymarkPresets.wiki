@@ -19,6 +19,7 @@
 ![](https://cdn.discordapp.com/attachments/793940584888664095/1016077964657573888/unknown.png)
 
 ### Diamond Limit Cut
+Numbers moved in slightly to create safe spots E/W for Diamond Weapon/Floor Ray limit cut.
 ```json
 {"Name":"Diamond Limit Cut","MapID":881,"A":{"X":100.0,"Y":0.0,"Z":81.25,"ID":0,"Active":true},"B":{"X":115.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":118.75,"ID":2,"Active":true},"D":{"X":85.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":93.5,"Y":0.0,"Z":90.0,"ID":4,"Active":true},"Two":{"X":106.5,"Y":0.0,"Z":90.0,"ID":5,"Active":true},"Three":{"X":93.5,"Y":0.0,"Z":110.0,"ID":6,"Active":true},"Four":{"X":106.5,"Y":0.0,"Z":110.0,"ID":7,"Active":true}}
 ```
