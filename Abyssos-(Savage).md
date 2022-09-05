@@ -33,8 +33,8 @@ Numbers moved in slightly to create safe spots E/W for Diamond Weapon/Flood Ray 
 ![](https://imgur.com/ZlEs9xp.png)
 
 ## Abyssos: The Eighth Circle (Savage)
-### Placeholder Boss 4
+### Standard
 ```json
-placeholder
+{"Name":"Clockspots","MapID":884,"A":{"X":100.0,"Y":0.0,"Z":85.0,"ID":0,"Active":true},"B":{"X":115.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":115.0,"ID":2,"Active":true},"D":{"X":85.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":110.0,"Y":0.0,"Z":90.0,"ID":4,"Active":true},"Two":{"X":110.0,"Y":0.0,"Z":110.0,"ID":5,"Active":true},"Three":{"X":90.0,"Y":0.0,"Z":110.0,"ID":6,"Active":true},"Four":{"X":90.0,"Y":0.0,"Z":90.0,"ID":7,"Active":true}}
 ```
-![](placeholder)
+![](https://cdn.discordapp.com/attachments/995231133778329620/1016483256767610890/unknown.png)
