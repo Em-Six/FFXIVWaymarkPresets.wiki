@@ -26,9 +26,9 @@ Numbers moved in slightly to create safe spots E/W for Diamond Weapon/Flood Ray 
 ![](https://user-images.githubusercontent.com/62917880/188342583-4c308316-d760-4f39-bbbc-d6978024feb8.png)
 
 ## Abyssos: The Seventh Circle (Savage)
-### Placeholder Boss 3
+### Braindead Purgation
 ```json
-{"Name":"Goku8","MapID":877,"A":{"X":114.49704,"Y":0.0,"Z":83.25,"ID":0,"Active":true},"B":{"X":121.75,"Y":0.0,"Z":87.4375,"ID":1,"Active":true},"C":{"X":121.75,"Y":0.0,"Z":95.8125,"ID":2,"Active":true},"D":{"X":114.49704,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":85.50296,"Y":0.0,"Z":83.25,"ID":4,"Active":true},"Two":{"X":78.25,"Y":0.0,"Z":87.4375,"ID":5,"Active":true},"Three":{"X":78.25,"Y":0.0,"Z":95.812,"ID":6,"Active":true},"Four":{"X":85.50296,"Y":0.0,"Z":100.0,"ID":7,"Active":true}}
+{"Name":"Goku8","MapID":877,"A":{"X":114.29,"Y":0.0,"Z":83.0,"ID":0,"Active":true},"B":{"X":121.87,"Y":0.0,"Z":87.38,"ID":1,"Active":true},"C":{"X":121.87,"Y":0.0,"Z":96.13,"ID":2,"Active":true},"D":{"X":114.29,"Y":0.0,"Z":100.5,"ID":3,"Active":true},"One":{"X":85.71,"Y":0.0,"Z":83.0,"ID":4,"Active":true},"Two":{"X":78.13,"Y":0.0,"Z":87.38,"ID":5,"Active":true},"Three":{"X":78.13,"Y":0.0,"Z":96.13,"ID":6,"Active":true},"Four":{"X":85.71,"Y":0.0,"Z":100.5,"ID":7,"Active":true}}
 ```
 ![](https://imgur.com/ZlEs9xp.png)
 
