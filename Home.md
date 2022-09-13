@@ -1,5 +1,5 @@
 # Regarding "Illicit waymarkers"
-I will keep thek on this wiki.
+I will keep them on this wiki.
 My stance on this is that SE should not make arenas larger than the placeable limit on waymarkers in game. We shouldn't need to use third party tools to place waymarkers at locations that are legitimately within a location the player can move to at any point in a fight.
 P.S. 5 waymark slots is a fucking insult.
 
