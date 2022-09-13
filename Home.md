@@ -1,5 +1,9 @@
+# Regarding "Illicit waymarkers"
+I will keep thek on this wiki.
+My stance on this is that SE should not make arenas larger than the placeable limit on waymarkers in game. We shouldn't need to use third party tools to place waymarkers at locations that are legitimately within a location the player can move to at any point in a fight.
+P.S. 5 waymark slots is a fucking insult.
 
-# I have taken a break from the game and will no longer be able to publish presets of my own for future content. If you have waymarks to share, please upload them or DM them to me on discord, so others can benefit. 
+## I have taken a break from the game and will no longer be able to publish presets of my own for future content. If you have waymarks to share, please upload them or DM them to me on discord, so others can benefit. 
 
 All presets here are for use with [PunishedPineapple's Waymark Preset Plugin](https://github.com/PunishedPineapple/WaymarkPresetPlugin), which uses [goat's FFXIV Quick Launcher](https://github.com/goatcorp/FFXIVQuickLauncher).
 
