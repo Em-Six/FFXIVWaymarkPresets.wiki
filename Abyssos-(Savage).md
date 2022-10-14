@@ -25,6 +25,14 @@ Numbers moved in slightly to create safe spots E/W for Diamond Weapon/Flood Ray 
 ```
 ![](https://user-images.githubusercontent.com/62917880/188342583-4c308316-d760-4f39-bbbc-d6978024feb8.png)
 
+### Diamond + Timer Strat Marker
+The purpose of those marker are to fuse Diamond safe spots and Timer strat safe spots
+```json
+{"Name":"Diamond + Timer strat marker","MapID":881,"A":{"X":111.5,"Y":0.0,"Z":95.5,"ID":0,"Active":true},"B":{"X":111.5,"Y":0.0,"Z":104.5,"ID":1,"Active":true},"C":{"X":88.5,"Y":0.0,"Z":104.5,"ID":2,"Active":true},"D":{"X":88.5,"Y":0.0,"Z":95.5,"ID":3,"Active":true},"One":{"X":106.0,"Y":0.0,"Z":88.0,"ID":4,"Active":true},"Two":{"X":106.0,"Y":0.0,"Z":112.0,"ID":5,"Active":true},"Three":{"X":94.0,"Y":0.0,"Z":112.0,"ID":6,"Active":true},"Four":{"X":94.0,"Y":0.0,"Z":88.0,"ID":7,"Active":true}}
+```
+
+![](https://i.imgur.com/mjFxWId.png)
+
 ## Abyssos: The Seventh Circle (Savage)
 ### ![](https://cdn.discordapp.com/emojis/604696219117158405.gif)Braindead Purgation ![](https://cdn.discordapp.com/emojis/604696219117158405.gif)
 ```json
