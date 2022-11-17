@@ -18,6 +18,7 @@ Please be aware that of course, there are many different strats for every fight 
 * [Abyssos (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Abyssos-(Savage))
 * [Asphodelos (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Asphodelos-(Savage))
 * [Extremes](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Endwalker-Extremes)
+* [Criterion Dungeons](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Criterion-Dungeons)
 
 ### Shadowbringers
 * [Delubrum Reginae (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Delubrum-Reginae-(Savage))
