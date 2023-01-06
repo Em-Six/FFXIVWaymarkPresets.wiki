@@ -3,7 +3,7 @@ I will keep them on this wiki.
 My stance on this is that SE should not make arenas larger than the placeable limit on waymarkers in game. We shouldn't need to use third party tools to place waymarkers at locations that are legitimately somewhere the player can move to at any point in a fight, especially if a mechanic is designed for the player to go to these spots.
 SE created this problem themselves.
 
-P.S. 5 waymark slots is a fucking insult.
+P.S. We need to be able to share them without going into the duty.
 
 ## I have taken a break from the game and will no longer be able to publish presets of my own for future content. If you have waymarks to share, please upload them or DM them to me on discord, so others can benefit. 
 
