@@ -16,6 +16,15 @@ From Battle Litany#3045 in Ultimate Pug Raiding server: Place divebombs on A, B 
 
 ![](https://i.imgur.com/5FOhDLy.png)
 
+### Neurolinks + Static divebombs + ABCD markers for divebombs
+Same as above but with the D marker for ABC/ACD divebomb options
+
+```json
+{"Name":"ABCD Divebombs","MapID":280,"A":{"X":19.0,"Y":0.0,"Z":-9.42,"ID":0,"Active":true},"B":{"X":7.5,"Y":0.0,"Z":19.079,"ID":1,"Active":true},"C":{"X":-18.059,"Y":0.0,"Z":10.079,"ID":2,"Active":true},"D":{"X":-7.489,"Y":0.0,"Z":-19.54,"ID":3,"Active":true},"One":{"X":-0.07,"Y":0.0,"Z":-8.88,"ID":4,"Active":true},"Two":{"X":7.82,"Y":0.0,"Z":5.579,"ID":5,"Active":true},"Three":{"X":-7.829,"Y":0.0,"Z":5.429,"ID":6,"Active":true},"Four":{"X":-0.039,"Y":0.0,"Z":-0.349,"ID":7,"Active":true}}
+```
+
+![](https://i.ibb.co/41LK0tq/abcd.png)
+
 ### Neurolinks (Flipped triangle) + Static divebombs + Mid stack point
 Same as the above, with flipped neurolink positions in case your group is more used to that placement
 ```json
