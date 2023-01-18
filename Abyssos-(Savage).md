@@ -47,13 +47,13 @@ The purpose of those marker are to fuse Diamond safe spots and Timer strat safe 
 ```
 ![](https://cdn.discordapp.com/attachments/995231133778329620/1016483256767610890/unknown.png)
 
-###High Concept
+### High Concept
 ```json
 {"Name":"High Concept","MapID":884,"A":{"X":117.531,"Y":0.0,"Z":82.394,"ID":0,"Active":true},"B":{"X":117.7,"Y":0.0,"Z":117.216,"ID":1,"Active":true},"C":{"X":82.823,"Y":0.0,"Z":117.213,"ID":2,"Active":true},"D":{"X":104.985,"Y":0.0,"Z":94.741,"ID":3,"Active":true},"One":{"X":88.489,"Y":0.0,"Z":80.738,"ID":4,"Active":true},"Two":{"X":80.601,"Y":0.0,"Z":90.739,"ID":5,"Active":true},"Three":{"X":89.753,"Y":0.0,"Z":81.265,"ID":6,"Active":true},"Four":{"X":105.044,"Y":0.0,"Z":83.843,"ID":7,"Active":true}}
 ```
 ![](https://cdn.discordapp.com/attachments/793940584888664095/1024123134728749066/unknown.png)
 
-###Phase 2 (PF-consistent)
+### Phase 2 (PF-consistent)
 ```json
 {"Name":"phase 2 main","MapID":884,"A":{"X":119.401,"Y":0.0,"Z":80.471,"ID":0,"Active":true},"B":{"X":118.869,"Y":0.0,"Z":119.137,"ID":1,"Active":true},"C":{"X":0.0,"Y":0.0,"Z":0.0,"ID":2,"Active":false},"D":{"X":100.01,"Y":0.0,"Z":89.913,"ID":3,"Active":true},"One":{"X":81.275,"Y":0.0,"Z":89.644,"ID":4,"Active":true},"Two":{"X":90.865,"Y":0.0,"Z":81.499,"ID":5,"Active":true},"Three":{"X":81.015,"Y":0.0,"Z":91.334,"ID":6,"Active":true},"Four":{"X":81.2,"Y":0.0,"Z":118.74,"ID":7,"Active":true}}
 ```
