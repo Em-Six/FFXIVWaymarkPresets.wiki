@@ -1,3 +1,11 @@
+## The Voidcast Dias (Extreme)
+### Clocks
+```json
+{"Name":"EX6 safer corner markers","MapID":950,"A":{"X":99.89,"Y":0.029,"Z":85.838,"ID":0,"Active":true},"B":{"X":114.435,"Y":0.029,"Z":99.778,"ID":1,"Active":true},"C":{"X":99.728,"Y":0.03,"Z":113.862,"ID":2,"Active":true},"D":{"X":86.173,"Y":0.03,"Z":99.97,"ID":3,"Active":true},"One":{"X":97.378,"Y":0.029,"Z":97.296,"ID":4,"Active":true},"Two":{"X":102.584,"Y":0.03,"Z":97.331,"ID":5,"Active":true},"Three":{"X":102.537,"Y":0.03,"Z":102.563,"ID":6,"Active":true},"Four":{"X":97.462,"Y":0.029,"Z":102.573,"ID":7,"Active":true}}
+```
+
+![](https://i.ibb.co/Gd5TS90/Screenshot-2023-05-28-231236.png)
+
 ## Mount Ordeals (Extreme)
 ### Clocks
 ```json
