@@ -14,3 +14,12 @@
 
 ![](https://i.imgur.com/HG8DfYz.png)
 
+## Containment Bay Z1T9 (Unreal) - Soar Markers
+### Markers from Maya#1998 in The Balance's #encounter_general 
+###https://discord.com/channels/277897135515762698/448209053743579186/1109777325140217896
+```json
+{"Name":"Imported","MapID":951,"A":{"X":4.916,"Y":0.0,"Z":-18.292,"ID":0,"Active":true},"B":{"X":16.196,"Y":0.0,"Z":-9.309,"ID":1,"Active":true},"C":{"X":18.292,"Y":0.0,"Z":4.902,"ID":2,"Active":true},"D":{"X":0.0,"Y":0.0,"Z":0.0,"ID":3,"Active":false},"One":{"X":-4.903,"Y":0.0,"Z":18.315,"ID":4,"Active":true},"Two":{"X":-16.272,"Y":0.0,"Z":9.354,"ID":5,"Active":true},"Three":{"X":-18.335,"Y":0.0,"Z":-4.913,"ID":6,"Active":true},"Four":{"X":0.0,"Y":0.0,"Z":0.0,"ID":7,"Active":false}}
+```
+
+![](https://i.ibb.co/bQjcMgN/Screenshot-2023-05-28-230652.png)
+
