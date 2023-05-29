@@ -23,3 +23,10 @@
 
 ![](https://i.ibb.co/bQjcMgN/Screenshot-2023-05-28-230652.png)
 
+### Clocks
+```json
+{"Name":"Imported","MapID":951,"A":{"X":0.0,"Y":0.0,"Z":-12.5,"ID":0,"Active":true},"B":{"X":12.5,"Y":0.0,"Z":0.0,"ID":1,"Active":true},"C":{"X":0.0,"Y":0.0,"Z":12.5,"ID":2,"Active":true},"D":{"X":-12.5,"Y":0.0,"Z":0.0,"ID":3,"Active":true},"One":{"X":8.0,"Y":0.0,"Z":-8.0,"ID":4,"Active":true},"Two":{"X":8.0,"Y":0.0,"Z":8.0,"ID":5,"Active":true},"Three":{"X":-8.0,"Y":0.0,"Z":8.0,"ID":6,"Active":true},"Four":{"X":-8.0,"Y":0.0,"Z":-8.0,"ID":7,"Active":true}}
+```
+
+![](https://imgur.com/OL1zhMH)
+
