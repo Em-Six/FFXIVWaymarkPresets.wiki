@@ -1,4 +1,4 @@
-## Another Sil'dihn Subterrane & Another Sil'dihn Subterrane (Savage)
+## Another Sil'dihn Subterrane & Another Sil'dihn Subterrane (Savage) - Normal MapID: 878 / Savage MapID: 879
 ### Boss 1: Silkie (Hector Guide)
 ```json
 {"Name":"Boss 1: Silkie (Hector Guide)","MapID":878,"A":{"X":-335.292,"Y":470.999,"Z":-166.971,"ID":0,"Active":true},"B":{"X":-322.436,"Y":470.999,"Z":-155.215,"ID":1,"Active":true},"C":{"X":-335.002,"Y":470.999,"Z":-142.475,"ID":2,"Active":true},"D":{"X":-347.483,"Y":470.999,"Z":-155.007,"ID":3,"Active":true},"One":{"X":-328.956,"Y":470.999,"Z":-161.442,"ID":4,"Active":true},"Two":{"X":-329.004,"Y":470.999,"Z":-148.901,"ID":5,"Active":true},"Three":{"X":-340.842,"Y":470.999,"Z":-149.009,"ID":6,"Active":true},"Four":{"X":-341.017,"Y":470.999,"Z":-161.47,"ID":7,"Active":true}}
@@ -12,3 +12,10 @@
 ```
 
 ![](https://i.imgur.com/nKmozOb.png)
+
+### Boss 3: Shadowhunter Zeless Gah (JP Banishment) 
+```json
+{"Name":"Another Sil'dihn Subterrane - Zeless Gah","MapID":878,"A":{"X":288.822,"Y":533.0,"Z":-124.562,"ID":0,"Active":true},"B":{"X":303.942,"Y":533.0,"Z":-105.04,"ID":1,"Active":true},"C":{"X":289.144,"Y":533.0,"Z":-85.7,"ID":2,"Active":true},"D":{"X":274.17,"Y":533.0,"Z":-104.943,"ID":3,"Active":true},"One":{"X":282.623,"Y":533.0,"Z":-117.033,"ID":4,"Active":true},"Two":{"X":0.0,"Y":0.0,"Z":0.0,"ID":5,"Active":false},"Three":{"X":295.043,"Y":533.0,"Z":-96.413,"ID":6,"Active":true},"Four":{"X":0.0,"Y":0.0,"Z":0.0,"ID":7,"Active":false}}
+```
+
+![](https://i.ibb.co/TqdwTJJ/Screenshot-2023-05-28-230346.png)
