@@ -19,9 +19,18 @@ placeholder
 ```
 ![](placeholder)
 
-## Anabaseios: The Twelveth Circle (Savage)
-### Placeholder
+## Anabaseios: The Twelveth Circle (Savage) - Phase 1
+### JP Orbs
+https://www.youtube.com/watch?v=Q375HwPEe2A
 ```json
-placeholder
+{"Name":"JP Orbs","MapID":801,"A":{"X":100.027,"Y":0.0,"Z":85.016,"ID":0,"Active":true},"B":{"X":115.002,"Y":0.0,"Z":99.964,"ID":1,"Active":true},"C":{"X":100.022,"Y":0.0,"Z":114.942,"ID":2,"Active":true},"D":{"X":84.923,"Y":0.0,"Z":99.947,"ID":3,"Active":true},"One":{"X":97.531,"Y":0.0,"Z":92.311,"ID":4,"Active":true},"Two":{"X":107.64,"Y":0.0,"Z":97.417,"ID":5,"Active":true},"Three":{"X":102.569,"Y":0.0,"Z":107.481,"ID":6,"Active":true},"Four":{"X":92.456,"Y":0.0,"Z":102.481,"ID":7,"Active":true}}
 ```
-![](placeholder)
+![](https://cdn.discordapp.com/attachments/1114462127386804264/1114466217000968232/image.png)
+
+## Anabaseios: The Twelveth Circle (Savage) - Phase 2
+### Kichiro Strat
+https://ff14.toolboxgaming.space/?id=553356092265461&preview=1
+```json
+{"Name":"Kichiro Strat","MapID":801,"A":{"X":102.54,"Y":0.0,"Z":89.839,"ID":0,"Active":true},"B":{"X":110.017,"Y":0.0,"Z":102.549,"ID":1,"Active":true},"C":{"X":97.31,"Y":0.0,"Z":109.942,"ID":2,"Active":true},"D":{"X":89.95,"Y":0.0,"Z":97.402,"ID":3,"Active":true},"One":{"X":113.573,"Y":0.0,"Z":86.351,"ID":4,"Active":true},"Two":{"X":113.763,"Y":0.0,"Z":113.83,"ID":5,"Active":true},"Three":{"X":86.269,"Y":0.0,"Z":113.886,"ID":6,"Active":true},"Four":{"X":86.246,"Y":0.0,"Z":86.439,"ID":7,"Active":true}}
+```
+![](https://cdn.discordapp.com/attachments/1114462127386804264/1114467441175699507/image.png)
