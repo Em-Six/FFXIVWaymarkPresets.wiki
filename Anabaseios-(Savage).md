@@ -13,9 +13,9 @@ placeholder
 ![](placeholder)
 
 ## Anabaseios: The Eleventh Circle (Savage)
-### Placeholder
+### Kindred 
 ```json
-placeholder
+{"Name":"Kindred","MapID":941,"A":{"X":99.923,"Y":0.0,"Z":86.804,"ID":0,"Active":true},"B":{"X":106.985,"Y":0.0,"Z":99.802,"ID":1,"Active":true},"C":{"X":99.954,"Y":0.0,"Z":112.835,"ID":2,"Active":true},"D":{"X":92.976,"Y":0.0,"Z":100.08,"ID":3,"Active":true},"One":{"X":109.206,"Y":0.0,"Z":90.809,"ID":4,"Active":true},"Two":{"X":104.922,"Y":0.0,"Z":105.09,"ID":5,"Active":true},"Three":{"X":90.768,"Y":0.0,"Z":109.133,"ID":6,"Active":true},"Four":{"X":94.959,"Y":0.0,"Z":94.654,"ID":7,"Active":true}}
 ```
 ![](placeholder)
 
