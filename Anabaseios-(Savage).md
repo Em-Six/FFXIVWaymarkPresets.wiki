@@ -18,7 +18,7 @@
 ## Anabaseios: The Eleventh Circle (Savage)
 ### Kindred 
 ```json
-{"Name":"Kindred","MapID":941,"A":{"X":99.923,"Y":0.0,"Z":86.804,"ID":0,"Active":true},"B":{"X":106.985,"Y":0.0,"Z":99.802,"ID":1,"Active":true},"C":{"X":99.954,"Y":0.0,"Z":112.835,"ID":2,"Active":true},"D":{"X":92.976,"Y":0.0,"Z":100.08,"ID":3,"Active":true},"One":{"X":109.206,"Y":0.0,"Z":90.809,"ID":4,"Active":true},"Two":{"X":104.922,"Y":0.0,"Z":105.09,"ID":5,"Active":true},"Three":{"X":90.768,"Y":0.0,"Z":109.133,"ID":6,"Active":true},"Four":{"X":94.959,"Y":0.0,"Z":94.654,"ID":7,"Active":true}}
+{"Name":"Kindred D&L","MapID":941,"A":{"X":100.0,"Y":0.0,"Z":87.0,"ID":0,"Active":true},"B":{"X":107.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":113.0,"ID":2,"Active":true},"D":{"X":93.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":109.192,"Y":0.0,"Z":90.808,"ID":4,"Active":true},"Two":{"X":105.0,"Y":0.0,"Z":105.0,"ID":5,"Active":true},"Three":{"X":90.808,"Y":0.0,"Z":109.192,"ID":6,"Active":true},"Four":{"X":95.05,"Y":0.0,"Z":95.05,"ID":7,"Active":true}}
 ```
 ![](placeholder)
 
