@@ -15,6 +15,13 @@
 ```
 ![](https://i.imgur.com/tH8ge0T.png)
 
+### Hector Markers
+```json
+{"Name":"Anabaseios: The Tenth Circle (Savage) - AutoImported","MapID":939,"A":{"X":91.962,"Y":0.0,"Z":114.282,"ID":0,"Active":true},"B":{"X":100.025,"Y":0.0,"Z":114.321,"ID":1,"Active":true},"C":{"X":108.046,"Y":0.0,"Z":114.306,"ID":2,"Active":true},"D":{"X":100.019,"Y":0.0,"Z":103.943,"ID":3,"Active":true},"One":{"X":94.819,"Y":0.0,"Z":93.835,"ID":4,"Active":true},"Two":{"X":105.378,"Y":0.0,"Z":93.728,"ID":5,"Active":true},"Three":{"X":92.321,"Y":0.0,"Z":100.435,"ID":6,"Active":true},"Four":{"X":107.609,"Y":0.0,"Z":100.66,"ID":7,"Active":true}}
+```
+![](https://i.imgur.com/N6zzsJH.png)
+
+
 ## Anabaseios: The Eleventh Circle (Savage)
 ### Kindred 
 ```json
