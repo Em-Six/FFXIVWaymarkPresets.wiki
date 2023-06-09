@@ -35,7 +35,7 @@ https://www.youtube.com/watch?v=Q375HwPEe2A
 ```json
 {"Name":"JP Orbs","MapID":801,"A":{"X":100.027,"Y":0.0,"Z":85.016,"ID":0,"Active":true},"B":{"X":115.002,"Y":0.0,"Z":99.964,"ID":1,"Active":true},"C":{"X":100.022,"Y":0.0,"Z":114.942,"ID":2,"Active":true},"D":{"X":84.923,"Y":0.0,"Z":99.947,"ID":3,"Active":true},"One":{"X":97.531,"Y":0.0,"Z":92.311,"ID":4,"Active":true},"Two":{"X":107.64,"Y":0.0,"Z":97.417,"ID":5,"Active":true},"Three":{"X":102.569,"Y":0.0,"Z":107.481,"ID":6,"Active":true},"Four":{"X":92.456,"Y":0.0,"Z":102.481,"ID":7,"Active":true}}
 ```
-![](https://cdn.discordapp.com/attachments/1114462127386804264/1114466217000968232/image.png)
+![](https://i.imgur.com/lBJsa0S.png)
 
 ## Anabaseios: The Twelveth Circle (Savage) - Phase 2
 ### Kichiro Strat
