@@ -30,23 +30,18 @@
 ![](https://i.imgur.com/eoLkWEg.png)
 
 ## Anabaseios: The Twelveth Circle (Savage) - Phase 1
-### JP Orbs
-https://www.youtube.com/watch?v=Q375HwPEe2A
-```json
-{"Name":"JP Orbs","MapID":801,"A":{"X":100.027,"Y":0.0,"Z":85.016,"ID":0,"Active":true},"B":{"X":115.002,"Y":0.0,"Z":99.964,"ID":1,"Active":true},"C":{"X":100.022,"Y":0.0,"Z":114.942,"ID":2,"Active":true},"D":{"X":84.923,"Y":0.0,"Z":99.947,"ID":3,"Active":true},"One":{"X":97.531,"Y":0.0,"Z":92.311,"ID":4,"Active":true},"Two":{"X":107.64,"Y":0.0,"Z":97.417,"ID":5,"Active":true},"Three":{"X":102.569,"Y":0.0,"Z":107.481,"ID":6,"Active":true},"Four":{"X":92.456,"Y":0.0,"Z":102.481,"ID":7,"Active":true}}
-```
-![](https://i.imgur.com/lBJsa0S.png)
+
 
 ## Anabaseios: The Twelveth Circle (Savage) - Phase 2
-### Kichiro Strat
-https://ff14.toolboxgaming.space/?id=553356092265461&preview=1
-```json
-{"Name":"Kichiro Strat","MapID":801,"A":{"X":102.54,"Y":0.0,"Z":89.839,"ID":0,"Active":true},"B":{"X":110.017,"Y":0.0,"Z":102.549,"ID":1,"Active":true},"C":{"X":97.31,"Y":0.0,"Z":109.942,"ID":2,"Active":true},"D":{"X":89.95,"Y":0.0,"Z":97.402,"ID":3,"Active":true},"One":{"X":113.573,"Y":0.0,"Z":86.351,"ID":4,"Active":true},"Two":{"X":113.763,"Y":0.0,"Z":113.83,"ID":5,"Active":true},"Three":{"X":86.269,"Y":0.0,"Z":113.886,"ID":6,"Active":true},"Four":{"X":86.246,"Y":0.0,"Z":86.439,"ID":7,"Active":true}}
-```
-![](https://i.imgur.com/9NO5XHY.png)
-
 ### Neverland Caloric
 ```json
 {"Name":"neverland caloric","MapID":943,"A":{"X":97.5,"Y":0.0,"Z":92.0,"ID":0,"Active":true},"B":{"X":102.5,"Y":0.0,"Z":92.0,"ID":1,"Active":true},"C":{"X":102.5,"Y":0.0,"Z":97.0,"ID":2,"Active":true},"D":{"X":97.5,"Y":0.0,"Z":97.0,"ID":3,"Active":true},"One":{"X":93.5,"Y":0.0,"Z":88.5,"ID":4,"Active":true},"Two":{"X":106.5,"Y":0.0,"Z":88.5,"ID":5,"Active":true},"Three":{"X":106.5,"Y":0.0,"Z":100.5,"ID":6,"Active":true},"Four":{"X":93.5,"Y":0.0,"Z":100.5,"ID":7,"Active":true}}
 ```
 ![](https://i.imgur.com/RQovKar.png)
+
+### JP Strat (Mochi-bagel)
+https://twitter.com/moche_bns/status/1664983632258412545
+```json
+{"Name":"JP Strat","MapID":943,"A":{"X":97.25,"Y":0.0,"Z":92.5,"ID":0,"Active":true},"B":{"X":102.75,"Y":0.0,"Z":92.5,"ID":1,"Active":true},"C":{"X":102.75,"Y":0.0,"Z":97.5,"ID":2,"Active":true},"D":{"X":97.25,"Y":0.0,"Z":97.5,"ID":3,"Active":true},"One":{"X":94.5,"Y":0.0,"Z":89.0,"ID":4,"Active":true},"Two":{"X":105.5,"Y":0.0,"Z":89.0,"ID":5,"Active":true},"Three":{"X":105.5,"Y":0.0,"Z":101.0,"ID":6,"Active":true},"Four":{"X":94.5,"Y":0.0,"Z":101.0,"ID":7,"Active":true}}
+```
+![](https://github.com/Em-Six/FFXIVWaymarkPresets/assets/2733827/e3de30bd-90c7-4ea1-a884-409718be7ada)
