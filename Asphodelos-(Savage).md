@@ -49,6 +49,13 @@
 {"Name":"Standard","MapID":801,"A":{"X":100.0,"Y":0.0,"Z":82.0,"ID":0,"Active":true},"B":{"X":118.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":118.0,"ID":2,"Active":true},"D":{"X":82.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":96.0,"Y":0.0,"Z":96.0,"ID":4,"Active":true},"Two":{"X":104.0,"Y":0.0,"Z":96.0,"ID":5,"Active":true},"Three":{"X":104.0,"Y":0.0,"Z":104.0,"ID":6,"Active":true},"Four":{"X":96.0,"Y":0.0,"Z":104.0,"ID":7,"Active":true}}
 ```
 
+### JP Orbs
+https://www.youtube.com/watch?v=Q375HwPEe2A
+```json
+{"Name":"JP Orbs","MapID":801,"A":{"X":100.027,"Y":0.0,"Z":85.016,"ID":0,"Active":true},"B":{"X":115.002,"Y":0.0,"Z":99.964,"ID":1,"Active":true},"C":{"X":100.022,"Y":0.0,"Z":114.942,"ID":2,"Active":true},"D":{"X":84.923,"Y":0.0,"Z":99.947,"ID":3,"Active":true},"One":{"X":97.531,"Y":0.0,"Z":92.311,"ID":4,"Active":true},"Two":{"X":107.64,"Y":0.0,"Z":97.417,"ID":5,"Active":true},"Three":{"X":102.569,"Y":0.0,"Z":107.481,"ID":6,"Active":true},"Four":{"X":92.456,"Y":0.0,"Z":102.481,"ID":7,"Active":true}}
+```
+![](https://i.imgur.com/lBJsa0S.png)
+
 ![](https://cdn.discordapp.com/attachments/879017860687622144/929114458998079538/unknown.png)
 
 ## Asphodelos: The Fourth Circle (Savage) - Hesperos Phase 2
@@ -65,3 +72,10 @@ For this strat: https://ff14.toolboxgaming.space/?id=538644459102461&preview=1
 {"Name":"Act 2 Uptime","MapID":801,"A":{"X":102.5,"Y":0.0,"Z":90.0,"ID":0,"Active":true},"B":{"X":110.0,"Y":0.0,"Z":102.5,"ID":1,"Active":true},"C":{"X":97.5,"Y":0.0,"Z":110.0,"ID":2,"Active":true},"D":{"X":90.0,"Y":0.0,"Z":97.5,"ID":3,"Active":true},"One":{"X":97.0,"Y":0.0,"Z":82.0,"ID":4,"Active":true},"Two":{"X":118.0,"Y":0.0,"Z":97.0,"ID":5,"Active":true},"Three":{"X":103.0,"Y":0.0,"Z":118.0,"ID":6,"Active":true},"Four":{"X":82.0,"Y":0.0,"Z":103.0,"ID":7,"Active":true}}
 ```
 ![](https://cdn.discordapp.com/attachments/879017860687622144/933847263590113300/unknown.png)
+
+### Kichiro Strat
+https://ff14.toolboxgaming.space/?id=553356092265461&preview=1
+```json
+{"Name":"Kichiro Strat","MapID":801,"A":{"X":102.54,"Y":0.0,"Z":89.839,"ID":0,"Active":true},"B":{"X":110.017,"Y":0.0,"Z":102.549,"ID":1,"Active":true},"C":{"X":97.31,"Y":0.0,"Z":109.942,"ID":2,"Active":true},"D":{"X":89.95,"Y":0.0,"Z":97.402,"ID":3,"Active":true},"One":{"X":113.573,"Y":0.0,"Z":86.351,"ID":4,"Active":true},"Two":{"X":113.763,"Y":0.0,"Z":113.83,"ID":5,"Active":true},"Three":{"X":86.269,"Y":0.0,"Z":113.886,"ID":6,"Active":true},"Four":{"X":86.246,"Y":0.0,"Z":86.439,"ID":7,"Active":true}}
+```
+![](https://i.imgur.com/9NO5XHY.png)
