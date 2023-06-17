@@ -30,7 +30,12 @@
 ![](https://i.imgur.com/eoLkWEg.png)
 
 ## Anabaseios: The Twelveth Circle (Savage) - Phase 1
-
+### Para 3
+Markers which show where the dps need to stand to not clip anyone with tethers during Para 3
+```json
+{"Name":"Para 3","MapID":943,"A":{"X":90.0,"Y":0.0,"Z":90.0,"ID":0,"Active":true},"B":{"X":90.0,"Y":0.0,"Z":97.5,"ID":1,"Active":true},"C":{"X":90.0,"Y":0.0,"Z":102.5,"ID":2,"Active":true},"D":{"X":90.0,"Y":0.0,"Z":110.0,"ID":3,"Active":true},"One":{"X":110.0,"Y":0.0,"Z":90.0,"ID":4,"Active":true},"Two":{"X":110.0,"Y":0.0,"Z":97.5,"ID":5,"Active":true},"Three":{"X":110.0,"Y":0.0,"Z":102.5,"ID":6,"Active":true},"Four":{"X":110.0,"Y":0.0,"Z":110.0,"ID":7,"Active":true}}
+```
+![](https://cdn.discordapp.com/attachments/1119706763491549234/1119706833196699718/image.png)
 
 ## Anabaseios: The Twelveth Circle (Savage) - Phase 2
 ### Neverland Caloric
