@@ -50,3 +50,11 @@ https://twitter.com/moche_bns/status/1664983632258412545
 {"Name":"JP Strat","MapID":943,"A":{"X":97.25,"Y":0.0,"Z":92.5,"ID":0,"Active":true},"B":{"X":102.75,"Y":0.0,"Z":92.5,"ID":1,"Active":true},"C":{"X":102.75,"Y":0.0,"Z":97.5,"ID":2,"Active":true},"D":{"X":97.25,"Y":0.0,"Z":97.5,"ID":3,"Active":true},"One":{"X":94.5,"Y":0.0,"Z":89.0,"ID":4,"Active":true},"Two":{"X":105.5,"Y":0.0,"Z":89.0,"ID":5,"Active":true},"Three":{"X":105.5,"Y":0.0,"Z":101.0,"ID":6,"Active":true},"Four":{"X":94.5,"Y":0.0,"Z":101.0,"ID":7,"Active":true}}
 ```
 ![](https://github.com/Em-Six/FFXIVWaymarkPresets/assets/2733827/e3de30bd-90c7-4ea1-a884-409718be7ada)
+
+
+### Papan Caloric
+```json
+{"Name":"Papan","MapID":943,"A":{"X":100.0,"Y":0.0,"Z":89.0,"ID":0,"Active":true},"B":{"X":104.0,"Y":0.0,"Z":93.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":97.0,"ID":2,"Active":true},"D":{"X":96.0,"Y":0.0,"Z":93.0,"ID":3,"Active":true},"One":{"X":87.0,"Y":0.0,"Z":93.0,"ID":4,"Active":true},"Two":{"X":113.0,"Y":0.0,"Z":93.0,"ID":5,"Active":true},"Three":{"X":92.0,"Y":0.0,"Z":92.0,"ID":6,"Active":true},"Four":{"X":108.0,"Y":0.0,"Z":92.0,"ID":7,"Active":true}}
+```
+
+![](https://cdn.discordapp.com/attachments/775952792354291712/1140464731195453450/image.png)
