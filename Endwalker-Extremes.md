@@ -1,3 +1,10 @@
+## The Abyssal Fracture (Extreme)
+### Safespots for Visceral Whirl
+```json
+{"Name":"EX7 safespots","MapID":965,"A":{"X":91.546,"Y":0.0,"Z":82.452,"ID":0,"Active":true},"B":{"X":109.32,"Y":0.0,"Z":82.467,"ID":1,"Active":true},"C":{"X":91.615,"Y":0.0,"Z":118.282,"ID":2,"Active":true},"D":{"X":108.843,"Y":0.0,"Z":118.326,"ID":3,"Active":true},"One":{"X":81.83,"Y":0.0,"Z":91.342,"ID":4,"Active":true},"Two":{"X":118.371,"Y":0.0,"Z":91.708,"ID":5,"Active":true},"Three":{"X":81.796,"Y":0.0,"Z":107.682,"ID":6,"Active":true},"Four":{"X":118.112,"Y":0.0,"Z":110.413,"ID":7,"Active":true}}
+```
+![image](https://github.com/Em-Six/FFXIVWaymarkPresets/assets/144722345/93fbb9b6-f7c4-47ed-b621-cd8477f4bfef)
+
 ## The Voidcast Dais (Extreme)
 ### Clocks
 ```json
