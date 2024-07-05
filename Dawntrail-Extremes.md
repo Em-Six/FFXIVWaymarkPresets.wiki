@@ -1,4 +1,4 @@
-## Valgarmanda
+## Valigarmanda
 
 ## Zoraal Ja
 ### Conga (Braindead)
