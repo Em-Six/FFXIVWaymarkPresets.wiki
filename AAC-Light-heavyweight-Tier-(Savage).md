@@ -21,12 +21,12 @@
 ![](https://cdn.discordapp.com/attachments/1135216044236087406/1268012966364581988/image.png?ex=66aae099&is=66a98f19&hm=bd228821e5e2e825f6b2e183ef4041417c851458289ea5e04095148684a1c1de&)
 
 ## AAC Light-heavyweight M3 (Savage)
-### PRESET NAME
+### Tagteam Safespots
 ```json
-PRESET GOES HERE
+{"Name":"Safespots for Clone Dash","MapID":990,"A":{"X":100.0,"Y":0.0,"Z":93.0,"ID":0,"Active":true},"B":{"X":107.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":107.0,"ID":2,"Active":true},"D":{"X":93.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":94.0,"Y":0.0,"Z":94.0,"ID":4,"Active":true},"Two":{"X":106.0,"Y":0.0,"Z":94.0,"ID":5,"Active":true},"Three":{"X":106.0,"Y":0.0,"Z":106.0,"ID":6,"Active":true},"Four":{"X":94.0,"Y":0.0,"Z":106.0,"ID":7,"Active":true}}
 ```
 
-![](IMAGE URL HERE)
+![](https://cdn.discordapp.com/attachments/1135216044236087406/1268307668716490862/image.png?ex=66abf310&is=66aaa190&hm=0536d7d227ed4058c5e1ce2dceae210696d33e1ecb3d508b90a9f3605617a899&)
 
 ## AAC Light-heavyweight M4 (Savage)
 ### PRESET NAME
