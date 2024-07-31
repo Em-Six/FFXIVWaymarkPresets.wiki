@@ -13,12 +13,12 @@
 
 
 ## AAC Light-heavyweight M2 (Savage)
-### PRESET NAME
+### Standard/Clocks
 ```json
-PRESET GOES HERE
+{"Name":"Standard","MapID":988,"A":{"X":100.0,"Y":0.0,"Z":85.0,"ID":0,"Active":true},"B":{"X":115.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":115.0,"ID":2,"Active":true},"D":{"X":85.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":90.0,"Y":0.0,"Z":90.0,"ID":4,"Active":true},"Two":{"X":110.0,"Y":0.0,"Z":90.0,"ID":5,"Active":true},"Three":{"X":110.0,"Y":0.0,"Z":110.0,"ID":6,"Active":true},"Four":{"X":90.0,"Y":0.0,"Z":110.0,"ID":7,"Active":true}}
 ```
 
-![](IMAGE URL HERE)
+![](https://cdn.discordapp.com/attachments/1135216044236087406/1268012966364581988/image.png?ex=66aae099&is=66a98f19&hm=bd228821e5e2e825f6b2e183ef4041417c851458289ea5e04095148684a1c1de&)
 
 ## AAC Light-heavyweight M3 (Savage)
 ### PRESET NAME
