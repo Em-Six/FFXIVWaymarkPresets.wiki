@@ -16,7 +16,7 @@
 {"Name":"M1S Colorpairs Sleeping cats","MapID":986,"A":{"X":100.0,"Y":0.0,"Z":94.0,"ID":0,"Active":true},"B":{"X":106.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":106.0,"ID":2,"Active":true},"D":{"X":94.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":90.044,"Y":0.0,"Z":94.906,"ID":4,"Active":true},"Two":{"X":109.988,"Y":0.0,"Z":94.914,"ID":5,"Active":true},"Three":{"X":110.039,"Y":0.0,"Z":104.994,"ID":6,"Active":true},"Four":{"X":90.009,"Y":0.0,"Z":104.854,"ID":7,"Active":true}}
 ```
 
-![](https://imgur.com/1uQey9B)
+![](https://i.imgur.com/iiBv7r9.png)
 
 ## AAC Light-heavyweight M2 (Savage)
 ### Standard/Clocks
