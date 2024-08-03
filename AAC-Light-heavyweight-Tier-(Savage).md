@@ -46,7 +46,7 @@ Number waymarks are placed for tagteam safespots. Letter Waymarks are placed for
 
 ### Witch Hunt
 
-Markers placed such that they are percetly bisected by the Narrowing/Widening Witch Hunt AoEs.
+Markers placed such that they are perfectly bisected by the Narrowing/Widening Witch Hunt AoEs.
 
 ![](https://cdn.discordapp.com/attachments/1135216044236087406/1269323893232107570/image.png?ex=66afa57f&is=66ae53ff&hm=153246ff517229958af5a1eae7122e337bc1f3dd60ef9a9542bc092755493ae8&)
 
