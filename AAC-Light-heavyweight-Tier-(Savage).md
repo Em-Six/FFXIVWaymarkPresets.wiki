@@ -4,7 +4,7 @@
 ```json
 {"Name":"Numbers for Sleepy Cats","MapID":986,"A":{"X":100.0,"Y":0.0,"Z":90.0,"ID":0,"Active":true},"B":{"X":110.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":110.0,"ID":2,"Active":true},"D":{"X":90.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":90.0,"Y":0.0,"Z":95.0,"ID":4,"Active":true},"Two":{"X":110.0,"Y":0.0,"Z":95.0,"ID":5,"Active":true},"Three":{"X":110.0,"Y":0.0,"Z":105.0,"ID":6,"Active":true},"Four":{"X":90.0,"Y":0.0,"Z":105.0,"ID":7,"Active":true}}
 ```
-![](https://cdn.discordapp.com/attachments/1135216044236087406/1268012674336297011/image.png?ex=66aae054&is=66a98ed4&hm=23bd3b32ab12b1d8e6ed69d059c9b8f184f3dee03bb6e78d0be09c6c820a7470&)
+![](https://i.imgur.com/fRLe2Zp.png)
 
 ### M1S
 ```json
