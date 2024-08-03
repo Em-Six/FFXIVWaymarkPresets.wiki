@@ -43,6 +43,19 @@ Number waymarks are placed for tagteam safespots. Letter Waymarks are placed for
 ![](https://cdn.discordapp.com/attachments/1135216044236087406/1268307668716490862/image.png?ex=66abf310&is=66aaa190&hm=0536d7d227ed4058c5e1ce2dceae210696d33e1ecb3d508b90a9f3605617a899&)
 
 ## AAC Light-heavyweight M4 (Savage)
+
+### Witch Hunt
+
+Markers placed such that they are percetly bisected by the Narrowing/Widening Witch Hunt AoEs.
+
+![](https://cdn.discordapp.com/attachments/1135216044236087406/1269323893232107570/image.png?ex=66afa57f&is=66ae53ff&hm=153246ff517229958af5a1eae7122e337bc1f3dd60ef9a9542bc092755493ae8&)
+
+```json
+{"Name":"Witch Hunt","MapID":992,"A":{"X":100.0,"Y":0.0,"Z":90.0,"ID":0,"Active":true},"B":{"X":110.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":110.0,"ID":2,"Active":true},"D":{"X":90.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":93.0,"Y":0.0,"Z":93.0,"ID":4,"Active":true},"Two":{"X":107.0,"Y":0.0,"Z":93.0,"ID":5,"Active":true},"Three":{"X":107.0,"Y":0.0,"Z":107.0,"ID":6,"Active":true},"Four":{"X":93.0,"Y":0.0,"Z":107.0,"ID":7,"Active":true}}
+```
+
+![](https://cdn.discordapp.com/attachments/1135216044236087406/1269323480537632879/image.png?ex=66afa51c&is=66ae539c&hm=6a6fcb3a8804108b54b8c2e054d7242a9145216d5ef5b5e4d7ad4f9db3b24959&)
+
 ### WITCH HUNT
 ```json
 {"Name":"M4S HUNT","MapID":992,"A":{"X":100.016,"Y":0.001,"Z":90.079,"ID":0,"Active":true},"B":{"X":110.085,"Y":0.0,"Z":99.914,"ID":1,"Active":true},"C":{"X":100.007,"Y":0.0,"Z":110.176,"ID":2,"Active":true},"D":{"X":89.93,"Y":0.0,"Z":100.102,"ID":3,"Active":true},"One":{"X":106.953,"Y":0.0,"Z":93.148,"ID":4,"Active":true},"Two":{"X":107.073,"Y":0.0,"Z":107.101,"ID":5,"Active":true},"Three":{"X":92.869,"Y":0.0,"Z":107.09,"ID":6,"Active":true},"Four":{"X":93.042,"Y":0.001,"Z":93.055,"ID":7,"Active":true}}
