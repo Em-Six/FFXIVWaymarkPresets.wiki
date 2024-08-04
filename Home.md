@@ -6,7 +6,7 @@ Please be aware that of course, there are many different strats for every fight 
 * [Unreals](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Unreals)
 
 ### Dawntrail
-* [AAC Light-heavyweight Tier (Savage))](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/AAC-Light-heavyweight-Tier-(Savage))
+* [AAC Light-heavyweight Tier (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/AAC-Light-heavyweight-Tier-(Savage))
 * [Extremes](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Dawntrail-Extremes)
 
 ### Endwalker
