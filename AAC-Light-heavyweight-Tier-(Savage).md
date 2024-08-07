@@ -67,10 +67,6 @@ Markers placed such that they are perfectly bisected by the Narrowing/Widening W
 
 Uptime cannons on sunrise, Use the cardinal of the waymark closest to the tower nearest you.
 
-![image](https://github.com/user-attachments/assets/ef120159-438b-4a05-8c7e-ceb1ab87ee98)
-![image](https://github.com/user-attachments/assets/b76c03f0-e29b-4ca5-b8f4-9b24dd15feb6)
-
-
 ```json
 {"Name":"Uptime/Braindead Sunrise","MapID":992,"A":{"X":92.79,"Y":0.001,"Z":92.852,"ID":0,"Active":true},"B":{"X":107.176,"Y":0.001,"Z":92.814,"ID":1,"Active":true},"C":{"X":107.184,"Y":0.001,"Z":107.113,"ID":2,"Active":true},"D":{"X":92.906,"Y":0.001,"Z":107.195,"ID":3,"Active":true},"One":{"X":92.003,"Y":0.0,"Z":157.003,"ID":4,"Active":true},"Two":{"X":107.997,"Y":0.0,"Z":157.003,"ID":5,"Active":true},"Three":{"X":107.997,"Y":0.0,"Z":172.997,"ID":6,"Active":true},"Four":{"X":92.003,"Y":0.0,"Z":172.997,"ID":7,"Active":true}}
 ```
