@@ -60,10 +60,3 @@ Markers placed such that they are perfectly bisected by the Narrowing/Widening W
 ```
 
 ![image](https://github.com/user-attachments/assets/b277ea42-12e0-4e34-be2c-f5cdc4c395d7)
-
-### WITCH HUNT
-```json
-{"Name":"M4S HUNT","MapID":992,"A":{"X":100.0,"Y":0.0,"Z":90.0,"ID":0,"Active":true},"B":{"X":110.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":110.0,"ID":2,"Active":true},"D":{"X":90.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":107.0,"Y":0.0,"Z":93.0,"ID":4,"Active":true},"Two":{"X":107.0,"Y":0.0,"Z":107.0,"ID":5,"Active":true},"Three":{"X":93.0,"Y":0.0,"Z":107.0,"ID":6,"Active":true},"Four":{"X":93.0,"Y":0.0,"Z":93.0,"ID":7,"Active":true}}
-```
-
-![](https://cdn.discordapp.com/attachments/828718432236339201/1269123086964359249/image.png?ex=66aeea7b&is=66ad98fb&hm=deb5fbc7f46149e3e4c7d9493c1f242032eccf1003a8e456e8cf991e43461262&)
