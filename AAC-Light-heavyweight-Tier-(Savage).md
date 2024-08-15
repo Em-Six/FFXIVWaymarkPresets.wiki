@@ -35,6 +35,13 @@
 
 ![image](https://i.imgur.com/M2giLOP.png)
 
+### M2S Outer/Centerstage
+```json
+{"Name":"Outer/Centerstage","MapID":988,"A":{"X":100.0,"Y":0.0,"Z":92.0,"ID":0,"Active":true},"B":{"X":108.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":108.0,"ID":2,"Active":true},"D":{"X":92.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":90.0,"Y":0.0,"Z":90.0,"ID":4,"Active":true},"Two":{"X":110.0,"Y":0.0,"Z":90.0,"ID":5,"Active":true},"Three":{"X":110.0,"Y":0.0,"Z":110.0,"ID":6,"Active":true},"Four":{"X":90.0,"Y":0.0,"Z":110.0,"ID":7,"Active":true}}
+```
+
+![image](https://i.imgur.com/AI2geJl.png)
+
 ## AAC Light-heavyweight M3 (Savage)
 ### Tagteam Safespots
 Number waymarks are placed for tagteam safespots. Letter Waymarks are placed for melees in Final Fusedown.
