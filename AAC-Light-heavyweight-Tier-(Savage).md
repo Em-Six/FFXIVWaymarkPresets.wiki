@@ -46,7 +46,7 @@
 ### Tagteam Safespots
 Number waymarks are placed for tagteam safespots. Letter Waymarks are placed for melees in Final Fusedown.
 
-![](https://cdn.discordapp.com/attachments/1135216044236087406/1269651658493923348/image.png?ex=66bf5740&is=66be05c0&hm=deab32e8cd01acd7d2360acd02e98ca0a6ade8a40102ca73e8c61211934be330&)
+![image](https://github.com/user-attachments/assets/50cb99b7-75ec-442b-b1f1-2159d4d75b70)
 
 ```json
 {"Name":"Safespots for Clone Dash","MapID":990,"A":{"X":100.0,"Y":0.0,"Z":93.0,"ID":0,"Active":true},"B":{"X":107.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":107.0,"ID":2,"Active":true},"D":{"X":93.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":94.0,"Y":0.0,"Z":94.0,"ID":4,"Active":true},"Two":{"X":106.0,"Y":0.0,"Z":94.0,"ID":5,"Active":true},"Three":{"X":106.0,"Y":0.0,"Z":106.0,"ID":6,"Active":true},"Four":{"X":94.0,"Y":0.0,"Z":106.0,"ID":7,"Active":true}}
@@ -60,7 +60,7 @@ Number waymarks are placed for tagteam safespots. Letter Waymarks are placed for
 
 Markers placed such that they are perfectly bisected by the Narrowing/Widening Witch Hunt AoEs.
 
-![](https://cdn.discordapp.com/attachments/1135216044236087406/1269323893232107570/image.png?ex=66bf777f&is=66be25ff&hm=cc78ba4a37058e0270460ac83730d0b164f7563fd42527a38e969f702fbafb82&)
+![image](https://github.com/user-attachments/assets/7384864c-893e-4ba1-a129-4ee762e38636)
 
 ```json
 {"Name":"Witch Hunt","MapID":992,"A":{"X":100.0,"Y":0.0,"Z":90.0,"ID":0,"Active":true},"B":{"X":110.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":110.0,"ID":2,"Active":true},"D":{"X":90.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":93.0,"Y":0.0,"Z":93.0,"ID":4,"Active":true},"Two":{"X":107.0,"Y":0.0,"Z":93.0,"ID":5,"Active":true},"Three":{"X":107.0,"Y":0.0,"Z":107.0,"ID":6,"Active":true},"Four":{"X":93.0,"Y":0.0,"Z":107.0,"ID":7,"Active":true}}
