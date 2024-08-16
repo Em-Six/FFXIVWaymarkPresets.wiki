@@ -46,7 +46,7 @@
 ### Tagteam Safespots
 Number waymarks are placed for tagteam safespots. Letter Waymarks are placed for melees in Final Fusedown.
 
-![](https://cdn.discordapp.com/attachments/1135216044236087406/1269651658493923348/image.png?ex=66b0d6c0&is=66af8540&hm=81e18fbcf2f76aee40b1e6f3f808041d528239ba6e1f0d3fe183ef77dc5d3c29&)
+![](https://cdn.discordapp.com/attachments/1135216044236087406/1269651658493923348/image.png?ex=66bf5740&is=66be05c0&hm=deab32e8cd01acd7d2360acd02e98ca0a6ade8a40102ca73e8c61211934be330&)
 
 ```json
 {"Name":"Safespots for Clone Dash","MapID":990,"A":{"X":100.0,"Y":0.0,"Z":93.0,"ID":0,"Active":true},"B":{"X":107.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":107.0,"ID":2,"Active":true},"D":{"X":93.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":94.0,"Y":0.0,"Z":94.0,"ID":4,"Active":true},"Two":{"X":106.0,"Y":0.0,"Z":94.0,"ID":5,"Active":true},"Three":{"X":106.0,"Y":0.0,"Z":106.0,"ID":6,"Active":true},"Four":{"X":94.0,"Y":0.0,"Z":106.0,"ID":7,"Active":true}}
