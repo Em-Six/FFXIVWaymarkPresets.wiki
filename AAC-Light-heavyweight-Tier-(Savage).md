@@ -13,9 +13,9 @@
 
 ![image](https://github.com/user-attachments/assets/a7d35e98-7c91-4c7e-8351-23b114018dcb)
 
-### M1S Color Pairs uptime, clone numbers
+### M1S Color Pairs, clone numbers
 ```json
-{"Name":"M1S Colorpairs Sleeping cats","MapID":986,"A":{"X":100.0,"Y":0.0,"Z":94.0,"ID":0,"Active":true},"B":{"X":106.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":106.0,"ID":2,"Active":true},"D":{"X":94.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":90.0,"Y":0.0,"Z":95.0,"ID":4,"Active":true},"Two":{"X":110.0,"Y":0.0,"Z":95.0,"ID":5,"Active":true},"Three":{"X":110.0,"Y":0.0,"Z":105.0,"ID":6,"Active":true},"Four":{"X":90.0,"Y":0.0,"Z":105.0,"ID":7,"Active":true}}
+{"Name":"Color pairs - Sleeping cats","MapID":986,"A":{"X":100,"Y":0.0,"Z":95,"ID":0,"Active":true},"B":{"X":105,"Y":0.0,"Z":100,"ID":1,"Active":true},"C":{"X":100,"Y":0.0,"Z":105,"ID":2,"Active":true},"D":{"X":95,"Y":0.0,"Z":100,"ID":3,"Active":true},"One":{"X":90,"Y":0.0,"Z":95,"ID":4,"Active":true},"Two":{"X":110,"Y":0.0,"Z":95,"ID":5,"Active":true},"Three":{"X":110,"Y":0.0,"Z":105,"ID":6,"Active":true},"Four":{"X":90.00,"Y":0.0,"Z":105,"ID":7,"Active":true}}
 ```
 
 ![](https://i.imgur.com/iiBv7r9.png)
