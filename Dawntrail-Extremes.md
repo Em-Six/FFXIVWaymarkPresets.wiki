@@ -1,3 +1,12 @@
+## The Minstrel's Ballad: Sphene's Burden
+### Standard with Uptime Cardinals
+```json
+{"Name":"Standard w/ Melee Uptime Cardinals","MapID":1017,"A":{"X":100.0,"Y":0.0,"Z":81.5,"ID":0,"Active":true},"B":{"X":117.0,"Y":0.0,"Z":99.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":118.5,"ID":2,"Active":true},"D":{"X":83.0,"Y":0.0,"Z":99.0,"ID":3,"Active":true},"One":{"X":81.5,"Y":0.0,"Z":81.5,"ID":4,"Active":true},"Two":{"X":118.5,"Y":0.0,"Z":81.5,"ID":5,"Active":true},"Three":{"X":118.5,"Y":0.0,"Z":118.5,"ID":6,"Active":true},"Four":{"X":81.5,"Y":0.0,"Z":118.5,"ID":7,"Active":true}}
+```
+
+![Screenshot 2024-11-20 212000](https://github.com/user-attachments/assets/a76ffe49-d2e1-48a9-bddd-9cdc5c0d7b2c)
+
+
 ## Worqor Lar Dor (Extreme)
 ### Standard
 ```json
