@@ -6,6 +6,13 @@
 
 ![Screenshot 2024-11-20 212000](https://github.com/user-attachments/assets/a76ffe49-d2e1-48a9-bddd-9cdc5c0d7b2c)
 
+### P2 Afk Spots
+```json
+{"Name":"P2 Afk Spots","MapID":1017,"A":{"X":91.323,"Y":0.0,"Z":86.624,"ID":0,"Active":true},"B":{"X":95.802,"Y":0.0,"Z":94.147,"ID":1,"Active":true},"C":{"X":91.679,"Y":0.0,"Z":97.593,"ID":2,"Active":true},"D":{"X":88.141,"Y":0.0,"Z":101.856,"ID":3,"Active":true},"One":{"X":108.662,"Y":0.0,"Z":86.565,"ID":4,"Active":true},"Two":{"X":104.257,"Y":0.0,"Z":94.212,"ID":5,"Active":true},"Three":{"X":108.364,"Y":0.0,"Z":97.565,"ID":6,"Active":true},"Four":{"X":111.841,"Y":0.0,"Z":101.852,"ID":7,"Active":true}}
+```
+
+![image](https://github.com/user-attachments/assets/bf4e4561-b919-4e4e-a414-355ef3769d7b)
+
 
 ## Worqor Lar Dor (Extreme)
 ### Standard
