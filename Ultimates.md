@@ -76,3 +76,10 @@ B, C and 3 are placed for the ["Box Strat"](https://i.imgur.com/Zh1FpQw.png) use
 ```
 
 ![](https://i.imgur.com/mfKM6BZ.png)
+
+
+## Futures Rewritten (Ultimate)
+### NAUR Standard Markers
+```json
+{"Name":"FRU","MapID":1006,"A":{"X":100.0,"Y":0.0,"Z":87.15,"ID":0,"Active":true},"B":{"X":112.85,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":112.85,"ID":2,"Active":true},"D":{"X":87.15,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":90.8,"Y":0.0,"Z":90.8,"ID":4,"Active":true},"Two":{"X":109.2,"Y":0.0,"Z":90.8,"ID":5,"Active":true},"Three":{"X":109.2,"Y":0.0,"Z":109.2,"ID":6,"Active":true},"Four":{"X":90.8,"Y":0.0,"Z":109.2,"ID":7,"Active":true}}
+```
