@@ -30,3 +30,9 @@
 
 ![](https://i.imgur.com/OL1zhMH.png)
 
+
+## The Jade Stoa (Unreal)
+```json
+{"Name":"The Jade Stoa (Unreal) - AutoImported","MapID":1007,"A":{"X":1.277,"Y":0.0,"Z":-18.502,"ID":0,"Active":true},"B":{"X":-18.388,"Y":0.0,"Z":3.13,"ID":1,"Active":true},"C":{"X":17.958,"Y":0.0,"Z":7.808,"ID":2,"Active":true},"D":{"X":0.0,"Y":0.0,"Z":0.0,"ID":3,"Active":false},"One":{"X":0.0,"Y":0.0,"Z":0.0,"ID":4,"Active":false},"Two":{"X":0.0,"Y":0.0,"Z":0.0,"ID":5,"Active":false},"Three":{"X":0.0,"Y":0.0,"Z":0.0,"ID":6,"Active":false},"Four":{"X":0.0,"Y":0.0,"Z":0.0,"ID":7,"Active":false}}
+```
+![](https://i.ibb.co/wK4WW8G/image.png)
