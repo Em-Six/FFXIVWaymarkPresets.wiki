@@ -1,0 +1,35 @@
+## AAC Cruiserweight M1 (Savage) (M5S)
+
+### Standard 
+```json
+{"Name":"Standard","MapID":1020,"A":{"X":100,"Y":0.0,"Z":92,"ID":0,"Active":true},"B":{"X":108,"Y":0.0,"Z":100,"ID":1,"Active":true},"C":{"X":100,"Y":0.0,"Z":108,"ID":2,"Active":true},"D":{"X":92,"Y":0.0,"Z":100,"ID":3,"Active":true},"One":{"X":88,"Y":0.0,"Z":88,"ID":4,"Active":true},"Two":{"X":112,"Y":0.0,"Z":88,"ID":5,"Active":true},"Three":{"X":112,"Y":0.0,"Z":112,"ID":6,"Active":true},"Four":{"X":88,"Y":0.0,"Z":112,"ID":7,"Active":true}}
+```
+![image](https://github.com/user-attachments/assets/3e69b5aa-8ba1-483a-be61-95d820b673a0)
+
+## AAC Cruiserweight M2 (Savage) (M6S)
+
+### Standard
+
+```json
+{"Name":"Standard","MapID":1022,"A":{"X":100.0,"Y":0.0,"Z":92.0,"ID":0,"Active":true},"B":{"X":108.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":108.0,"ID":2,"Active":true},"D":{"X":92.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":92.0,"Y":0.0,"Z":92.0,"ID":4,"Active":true},"Two":{"X":108.0,"Y":0.0,"Z":92.0,"ID":5,"Active":true},"Three":{"X":108.0,"Y":0.0,"Z":108.0,"ID":6,"Active":true},"Four":{"X":92.0,"Y":0.0,"Z":108.0,"ID":7,"Active":true}}
+```
+![image](https://github.com/user-attachments/assets/7ff54345-4d16-41f6-8c4a-7a3b0af87657)
+
+## AAC Cruiserweight M3 (Savage) (M7S)
+
+### Standard
+Number markers for P1, Letter markers for P3
+
+```json
+{"Name":"Standard","MapID":1024,"A":{"X":90.0,"Y":-200.0,"Z":-5.0,"ID":0,"Active":true},"B":{"X":110.0,"Y":-200.0,"Z":-5.0,"ID":1,"Active":true},"C":{"X":110.0,"Y":-200.0,"Z":15.0,"ID":2,"Active":true},"D":{"X":90.0,"Y":-200.0,"Z":15.0,"ID":3,"Active":true},"One":{"X":91.0,"Y":0.0,"Z":91.0,"ID":4,"Active":true},"Two":{"X":109.0,"Y":0.0,"Z":91.0,"ID":5,"Active":true},"Three":{"X":109.0,"Y":0.0,"Z":109.0,"ID":6,"Active":true},"Four":{"X":91.0,"Y":0.0,"Z":109.0,"ID":7,"Active":true}}
+```
+![image](https://github.com/user-attachments/assets/edfa27fe-0f54-482d-ba3e-83d7c86c7345)
+![image](https://github.com/user-attachments/assets/53e08695-0eba-46c1-8dd8-38338c5e82a7)
+
+
+## AAC Cruiserweight M4 (Savage) (M8S)
+
+### Standard
+```
+--- to be added---
+```
