@@ -33,6 +33,14 @@ Same as the above, with flipped neurolink positions in case your group is more u
 
 ![](https://i.imgur.com/1K7mo6T.png)
 
+### Role assignment
+```json
+{"Name":"UCoB Roles","MapID":280,"A":{"X":-1.75,"Y":0.0,"Z":8.0,"ID":0,"Active":true},"B":{"X":-1.75,"Y":0.0,"Z":12.0,"ID":1,"Active":true},"C":{"X":-1.75,"Y":0.0,"Z":16.0,"ID":2,"Active":true},"D":{"X":-1.75,"Y":0.0,"Z":20.0,"ID":3,"Active":true},"One":{"X":1.75,"Y":0.0,"Z":8.0,"ID":4,"Active":true},"Two":{"X":1.75,"Y":0.0,"Z":12.0,"ID":5,"Active":true},"Three":{"X":1.75,"Y":0.0,"Z":16.0,"ID":6,"Active":true},"Four":{"X":1.75,"Y":0.0,"Z":20.0,"ID":7,"Active":true}}
+```
+
+![image](https://github.com/user-attachments/assets/213f0611-08cc-4462-921b-afbbfd9823b0)
+
+
 ## The Weapon's Refrain
 ### Titan Goal Positions + Primal Roulette Positions
 
