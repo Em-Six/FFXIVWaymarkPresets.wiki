@@ -2,7 +2,7 @@
 
 ### Standard 
 ```json
-{"Name":"Standard","MapID":1020,"A":{"X":100,"Y":0.0,"Z":92,"ID":0,"Active":true},"B":{"X":108,"Y":0.0,"Z":100,"ID":1,"Active":true},"C":{"X":100,"Y":0.0,"Z":108,"ID":2,"Active":true},"D":{"X":92,"Y":0.0,"Z":100,"ID":3,"Active":true},"One":{"X":88,"Y":0.0,"Z":88,"ID":4,"Active":true},"Two":{"X":112,"Y":0.0,"Z":88,"ID":5,"Active":true},"Three":{"X":112,"Y":0.0,"Z":112,"ID":6,"Active":true},"Four":{"X":88,"Y":0.0,"Z":112,"ID":7,"Active":true}}
+{"Name":"Standard","MapID":1020,"A":{"X":100.0,"Y":0.0,"Z":92.5,"ID":0,"Active":true},"B":{"X":107.5,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":107.5,"ID":2,"Active":true},"D":{"X":92.5,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":87.5,"Y":0.0,"Z":87.5,"ID":4,"Active":true},"Two":{"X":112.5,"Y":0.0,"Z":87.5,"ID":5,"Active":true},"Three":{"X":112.5,"Y":0.0,"Z":112.5,"ID":6,"Active":true},"Four":{"X":87.5,"Y":0.0,"Z":112.5,"ID":7,"Active":true}}
 ```
 ![image](https://github.com/user-attachments/assets/3e69b5aa-8ba1-483a-be61-95d820b673a0)
 
