@@ -30,6 +30,8 @@ Number markers for P1, Letter markers for P3
 ## AAC Cruiserweight M4 (Savage) (M8S)
 
 ### Standard
+Phase 1 Markers
+```json
+{"Name":"M8S Phase 1 Markers","MapID":1026,"A":{"X":100.0,"Y":0.0,"Z":89.331,"ID":0,"Active":true},"B":{"X":110.796,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":110.996,"ID":2,"Active":true},"D":{"X":88.61,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":92.0,"Y":0.0,"Z":92.0,"ID":4,"Active":true},"Two":{"X":108.0,"Y":0.0,"Z":92.0,"ID":5,"Active":true},"Three":{"X":108.0,"Y":0.0,"Z":108.0,"ID":6,"Active":true},"Four":{"X":92.0,"Y":0.0,"Z":108.0,"ID":7,"Active":true}}
 ```
---- to be added---
-```
+![image](https://github.com/user-attachments/assets/2e24d00f-c076-47c6-8165-390ac9846706)
