@@ -26,19 +26,22 @@ Number markers for P1, Letter markers for P3
 ![image](https://github.com/user-attachments/assets/edfa27fe-0f54-482d-ba3e-83d7c86c7345)
 ![image](https://github.com/user-attachments/assets/53e08695-0eba-46c1-8dd8-38338c5e82a7)
 
+### P3 Seed Drops
+Standard number markers for P1, Cardinal letter markers for P3
+
+```json
+{"Name":"P3 seed drops","MapID":1024,"A":{"X":100.0,"Y":-200.0,"Z":-5.0,"ID":0,"Active":true},"B":{"X":110.0,"Y":-200.0,"Z":5.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":-200.0,"Z":15.0,"ID":2,"Active":true},"D":{"X":90.0,"Y":-200.0,"Z":5.0,"ID":3,"Active":true},"One":{"X":91.0,"Y":0.0,"Z":91.0,"ID":4,"Active":true},"Two":{"X":109.0,"Y":0.0,"Z":91.0,"ID":5,"Active":true},"Three":{"X":109.0,"Y":0.0,"Z":109.0,"ID":6,"Active":true},"Four":{"X":91.0,"Y":0.0,"Z":109.0,"ID":7,"Active":true}}
+```
+![image](https://github.com/user-attachments/assets/edfa27fe-0f54-482d-ba3e-83d7c86c7345)
+![image](https://github.com/user-attachments/assets/b3051dfb-27bc-4b68-8c4d-cbfe98bcd701)
 
 ## AAC Cruiserweight M4 (Savage) (M8S)
 
 ### Standard
 Phase 1 Markers
-```json
-{"Name":"M8S Phase 1 Markers","MapID":1026,"A":{"X":100.0,"Y":0.0,"Z":89.331,"ID":0,"Active":true},"B":{"X":110.796,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":110.996,"ID":2,"Active":true},"D":{"X":88.61,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":92.0,"Y":0.0,"Z":92.0,"ID":4,"Active":true},"Two":{"X":108.0,"Y":0.0,"Z":92.0,"ID":5,"Active":true},"Three":{"X":108.0,"Y":0.0,"Z":108.0,"ID":6,"Active":true},"Four":{"X":92.0,"Y":0.0,"Z":108.0,"ID":7,"Active":true}}
-```
-![image](https://github.com/user-attachments/assets/2e24d00f-c076-47c6-8165-390ac9846706)
+Better aligned - center of each waymark lies directly on the edge of the arena
 
-### Better aligned - center of each waymark lies directly on the edge of the arena
-Phase 1 Markers
 ```json
-{"Name":"Aligned","MapID":1026,"A":{"X":100.0,"Y":0.0,"Z":88.0,"ID":0,"Active":true},"B":{"X":112.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":112.0,"ID":2,"Active":true},"D":{"X":88.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":91.51472,"Y":0.0,"Z":91.51472,"ID":4,"Active":true},"Two":{"X":108.48528,"Y":0.0,"Z":91.51472,"ID":5,"Active":true},"Three":{"X":108.48528,"Y":0.0,"Z":108.48528,"ID":6,"Active":true},"Four":{"X":91.51472,"Y":0.0,"Z":108.48528,"ID":7,"Active":true}}
+{"Name":"M8S Aligned","MapID":1026,"A":{"X":100.0,"Y":0.0,"Z":88.0,"ID":0,"Active":true},"B":{"X":112.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":112.0,"ID":2,"Active":true},"D":{"X":88.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":91.51472,"Y":0.0,"Z":91.51472,"ID":4,"Active":true},"Two":{"X":108.48528,"Y":0.0,"Z":91.51472,"ID":5,"Active":true},"Three":{"X":108.48528,"Y":0.0,"Z":108.48528,"ID":6,"Active":true},"Four":{"X":91.51472,"Y":0.0,"Z":108.48528,"ID":7,"Active":true}}
 ```
 ![image](https://github.com/user-attachments/assets/6cd6306c-daef-4579-a727-7bd1a7c987ff)
