@@ -35,6 +35,14 @@ Standard number markers for P1, Cardinal letter markers for P3
 ![image](https://github.com/user-attachments/assets/edfa27fe-0f54-482d-ba3e-83d7c86c7345)
 ![image](https://github.com/user-attachments/assets/b3051dfb-27bc-4b68-8c4d-cbfe98bcd701)
 
+### Billi P2 Seeds
+[https://raidplan.io/plan/s_q_kuYAhHcOLcxb](https://raidplan.io/plan/s_q_kuYAhHcOLcxb)
+
+```json
+{"Name":"Harm Reduction - Billi","MapID":1024,"A":{"X":91.5,"Y":0.0,"Z":22.2,"ID":0,"Active":true},"B":{"X":98.333336,"Y":0.0,"Z":6.667,"ID":0,"Active":true},"C":{"X":101.667,"Y":0.0,"Z":1.667,"ID":0,"Active":true},"D":{"X":108.5,"Y":0.0,"Z":-12.2,"ID":0,"Active":true},"One":{"X":90.0,"Y":-200.0,"Z":-5.0,"ID":0,"Active":true},"Two":{"X":110.0,"Y":-200.0,"Z":-5.0,"ID":0,"Active":true},"Three":{"X":110.0,"Y":-200.0,"Z":15.0,"ID":0,"Active":true},"Four":{"X":90.0,"Y":-200.0,"Z":15.0,"ID":0,"Active":true}}
+```
+![image](https://github.com/user-attachments/assets/a9162865-83db-4d50-874a-f916b39b4734)
+
 ## AAC Cruiserweight M4 (Savage) (M8S)
 
 ### Standard
