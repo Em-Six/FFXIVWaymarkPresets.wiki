@@ -37,3 +37,9 @@
 ```
 ![image](https://github.com/user-attachments/assets/182ff379-7104-4193-ba7f-cd383bb27d03)
 
+### EU PF WMG/Hector
+```json
+{"Name":"EU PF","MapID":1031,"A":{"X":100.0,"Y":0.0,"Z":88.0,"ID":0,"Active":true},"B":{"X":112.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":112.0,"ID":2,"Active":true},"D":{"X":88.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":92.221825,"Y":0.0,"Z":92.221825,"ID":4,"Active":true},"Two":{"X":107.778175,"Y":0.0,"Z":92.221825,"ID":5,"Active":true},"Three":{"X":107.778175,"Y":0.0,"Z":107.778175,"ID":6,"Active":true},"Four":{"X":92.221825,"Y":0.0,"Z":107.778175,"ID":7,"Active":true}}
+```
+![image](https://github.com/user-attachments/assets/30078e4c-1e72-4c8a-9c10-1473db460a7e)
+
