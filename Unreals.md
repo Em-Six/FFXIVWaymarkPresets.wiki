@@ -36,3 +36,10 @@
 {"Name":"The Jade Stoa (Unreal) - AutoImported","MapID":1007,"A":{"X":1.277,"Y":0.0,"Z":-18.502,"ID":0,"Active":true},"B":{"X":-18.388,"Y":0.0,"Z":3.13,"ID":1,"Active":true},"C":{"X":17.958,"Y":0.0,"Z":7.808,"ID":2,"Active":true},"D":{"X":0.0,"Y":0.0,"Z":0.0,"ID":3,"Active":false},"One":{"X":0.0,"Y":0.0,"Z":0.0,"ID":4,"Active":false},"Two":{"X":0.0,"Y":0.0,"Z":0.0,"ID":5,"Active":false},"Three":{"X":0.0,"Y":0.0,"Z":0.0,"ID":6,"Active":false},"Four":{"X":0.0,"Y":0.0,"Z":0.0,"ID":7,"Active":false}}
 ```
 ![](https://i.ibb.co/wK4WW8G/image.png)
+
+## Hell's Kier (Unreal)
+```json
+{"Name":"Hell's Kier","MapID":1029,"A":{"X":100.0,"Y":0.0,"Z":84.0,"ID":0,"Active":true},"B":{"X":116.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":116.0,"ID":2,"Active":true},"D":{"X":84.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":88.686295,"Y":0.0,"Z":88.686295,"ID":4,"Active":true},"Two":{"X":111.313705,"Y":0.0,"Z":88.686295,"ID":5,"Active":true},"Three":{"X":111.313705,"Y":0.0,"Z":111.313705,"ID":6,"Active":true},"Four":{"X":88.686295,"Y":0.0,"Z":111.313705,"ID":7,"Active":true}}
+```
+![image](https://github.com/user-attachments/assets/84146f99-1989-4a56-afed-1a824bb5f482)
+
