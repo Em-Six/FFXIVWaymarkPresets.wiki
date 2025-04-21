@@ -53,3 +53,14 @@ Better aligned - center of each waymark lies directly on the edge of the arena
 {"Name":"M8S Aligned","MapID":1026,"A":{"X":100.0,"Y":0.0,"Z":88.0,"ID":0,"Active":true},"B":{"X":112.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":112.0,"ID":2,"Active":true},"D":{"X":88.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":91.51472,"Y":0.0,"Z":91.51472,"ID":4,"Active":true},"Two":{"X":108.48528,"Y":0.0,"Z":91.51472,"ID":5,"Active":true},"Three":{"X":108.48528,"Y":0.0,"Z":108.48528,"ID":6,"Active":true},"Four":{"X":91.51472,"Y":0.0,"Z":108.48528,"ID":7,"Active":true}}
 ```
 ![image](https://github.com/user-attachments/assets/6cd6306c-daef-4579-a727-7bd1a7c987ff)
+
+Phase 1 Markers
+Hexagonal (true)
+
+```json
+{"Name":"M8S Hexagonal (true)","MapID":1026,"A":{"X":100.0,"Y":0.0,"Z":88.0,"ID":0,"Active":true},"B":{"X":112.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":112.0,"ID":2,"Active":true},"D":{"X":88.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":94.0,"Y":0.0,"Z":89.61,"ID":4,"Active":true},"Two":{"X":106.0,"Y":0.0,"Z":89.61,"ID":5,"Active":true},"Three":{"X":106.0,"Y":0.0,"Z":110.39,"ID":6,"Active":true},"Four":{"X":94.0,"Y":0.0,"Z":110.39,"ID":7,"Active":true}}
+```
+![image](https://github.com/user-attachments/assets/161f2ebf-9609-401e-944d-4dde71e3ff60)
+
+
+
