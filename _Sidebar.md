@@ -2,7 +2,8 @@
 * [Ultimates](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Ultimates)
 * [Unreals](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Unreals)
 ### Dawntrail
-* [AAC-Light-heavyweight](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/AAC-Light-heavyweight-Tier-(Savage))
+* [AAC Cruiserweight (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/AAC-Cruiserweight-Tier-(Savage))
+* [AAC Light-heavyweight (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/AAC-Light-heavyweight-Tier-(Savage))
 * [Extremes](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Dawntrail-Extremes)
 ### Endwalker
 * [Anabaseios (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Anabaseios-(Savage))
