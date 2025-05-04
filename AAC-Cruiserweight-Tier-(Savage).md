@@ -63,6 +63,16 @@ Better aligned - center of each waymark lies directly on the edge of the arena
 ```
 ![image](https://github.com/user-attachments/assets/6cd6306c-daef-4579-a727-7bd1a7c987ff)
 
+Phase 1 Markers with Phase 2 C Marker
+Better aligned - center of each waymark lies directly on the edge of the arena
+
+```json
+{"Name":"M8S Aligned with Phase 2 C","MapID":1026,"A":{"X":100.0,"Y":0.0,"Z":88.0,"ID":0,"Active":true},"B":{"X":112.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":-150.0,"Z":118.0,"ID":2,"Active":true},"D":{"X":88.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":91.51472,"Y":0.0,"Z":91.51472,"ID":4,"Active":true},"Two":{"X":108.48528,"Y":0.0,"Z":91.51472,"ID":5,"Active":true},"Three":{"X":108.48528,"Y":0.0,"Z":108.48528,"ID":6,"Active":true},"Four":{"X":91.51472,"Y":0.0,"Z":108.48528,"ID":7,"Active":true}}
+```
+![image](https://github.com/user-attachments/assets/a2390234-202a-407e-9544-c86b824533a6)
+![image](https://github.com/user-attachments/assets/888f9434-77eb-45ff-bc3e-b8f504cb2fdb)
+
+
 Phase 1 Markers
 Hexagonal (true)
 
