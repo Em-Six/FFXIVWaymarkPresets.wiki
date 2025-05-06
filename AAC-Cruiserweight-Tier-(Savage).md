@@ -48,7 +48,7 @@ Standard number markers for P1, Cardinal letter markers for P3
 [https://raidplan.io/plan/FGvPnlaAe1fwlsIB](https://raidplan.io/plan/FGvPnlaAe1fwlsIB)
 
 ```json
-{{"Name":"Locked Seed","MapID":1024,"A":{"X":90.0,"Y":-200.0,"Z":-5.0,"ID":0,"Active":true},"B":{"X":110.0,"Y":-200.0,"Z":-5.0,"ID":1,"Active":true},"C":{"X":110.0,"Y":-200.0,"Z":15.0,"ID":2,"Active":true},"D":{"X":90.0,"Y":-200.0,"Z":15.0,"ID":3,"Active":true},"One":{"X":95.198,"Y":0.0,"Z":26.791,"ID":4,"Active":true},"Two":{"X":94.888,"Y":0.0,"Z":7.643,"ID":5,"Active":true},"Three":{"X":104.691,"Y":0.0,"Z":-16.857,"ID":6,"Active":true},"Four":{"X":104.857,"Y":0.0,"Z":2.019,"ID":7,"Active":true}}}
+{"Name":"Locked Seed","MapID":1024,"A":{"X":90.0,"Y":-200.0,"Z":-5.0,"ID":0,"Active":true},"B":{"X":110.0,"Y":-200.0,"Z":-5.0,"ID":1,"Active":true},"C":{"X":110.0,"Y":-200.0,"Z":15.0,"ID":2,"Active":true},"D":{"X":90.0,"Y":-200.0,"Z":15.0,"ID":3,"Active":true},"One":{"X":95.198,"Y":0.0,"Z":26.791,"ID":4,"Active":true},"Two":{"X":94.888,"Y":0.0,"Z":7.643,"ID":5,"Active":true},"Three":{"X":104.691,"Y":0.0,"Z":-16.857,"ID":6,"Active":true},"Four":{"X":104.857,"Y":0.0,"Z":2.019,"ID":7,"Active":true}}
 ```
 ![image](https://github.com/user-attachments/assets/209f8cfa-8380-4d50-8b49-b6479a4fd7b5)
 
