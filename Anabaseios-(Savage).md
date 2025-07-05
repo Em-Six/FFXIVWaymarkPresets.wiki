@@ -58,3 +58,10 @@ https://twitter.com/moche_bns/status/1664983632258412545
 ```
 
 ![](https://cdn.discordapp.com/attachments/775952792354291712/1140464731195453450/image.png)
+
+### Phase 2: Caloric
+```json
+{"Name":"Anabaseios: The Twelfth Circle (Savage) - AutoImported","MapID":943,"A":{"X":100.0,"Y":0.0,"Z":89.0,"ID":0,"Active":true},"B":{"X":104.0,"Y":0.0,"Z":93.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":97.0,"ID":2,"Active":true},"D":{"X":96.0,"Y":0.0,"Z":93.0,"ID":3,"Active":true},"One":{"X":87.0,"Y":0.0,"Z":93.0,"ID":4,"Active":true},"Two":{"X":113.0,"Y":0.0,"Z":93.0,"ID":5,"Active":true},"Three":{"X":92.0,"Y":0.0,"Z":92.0,"ID":6,"Active":true},"Four":{"X":108.0,"Y":0.0,"Z":92.0,"ID":7,"Active":true}}
+```
+![image](https://github.com/user-attachments/assets/e69f96cf-6ebe-41de-abf3-967ec26e73db)
+
