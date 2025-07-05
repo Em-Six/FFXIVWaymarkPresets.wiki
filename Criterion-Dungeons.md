@@ -1,19 +1,19 @@
 ## Another Sil'dihn Subterrane & Another Sil'dihn Subterrane (Savage) - Normal MapID: 878 / Savage MapID: 879
-### Boss 1: Silkie (Hector Guide)
+### Silkie (Hector Guide)
 ```json
-{"Name":"Boss 1: Silkie (Hector Guide)","MapID":878,"A":{"X":-335.292,"Y":470.999,"Z":-166.971,"ID":0,"Active":true},"B":{"X":-322.436,"Y":470.999,"Z":-155.215,"ID":1,"Active":true},"C":{"X":-335.002,"Y":470.999,"Z":-142.475,"ID":2,"Active":true},"D":{"X":-347.483,"Y":470.999,"Z":-155.007,"ID":3,"Active":true},"One":{"X":-328.956,"Y":470.999,"Z":-161.442,"ID":4,"Active":true},"Two":{"X":-329.004,"Y":470.999,"Z":-148.901,"ID":5,"Active":true},"Three":{"X":-340.842,"Y":470.999,"Z":-149.009,"ID":6,"Active":true},"Four":{"X":-341.017,"Y":470.999,"Z":-161.47,"ID":7,"Active":true}}
+{"Name":"Boss 1: Silkie","MapID":878,"A":{"X":-335.292,"Y":470.999,"Z":-166.971,"ID":0,"Active":true},"B":{"X":-322.436,"Y":470.999,"Z":-155.215,"ID":1,"Active":true},"C":{"X":-335.002,"Y":470.999,"Z":-142.475,"ID":2,"Active":true},"D":{"X":-347.483,"Y":470.999,"Z":-155.007,"ID":3,"Active":true},"One":{"X":-328.956,"Y":470.999,"Z":-161.442,"ID":4,"Active":true},"Two":{"X":-329.004,"Y":470.999,"Z":-148.901,"ID":5,"Active":true},"Three":{"X":-340.842,"Y":470.999,"Z":-149.009,"ID":6,"Active":true},"Four":{"X":-341.017,"Y":470.999,"Z":-161.47,"ID":7,"Active":true}}
 ```
 
 ![](https://i.imgur.com/z8OIiou.png)
 
-### Boss 2: Gladiator of Sil'dihn (Hector Guide)
+### Gladiator of Sil'dih (Hector Guide)
 ```json
-{"Name":"Boss 2: Gladiator of Sil'dihn (Hector Guide)","MapID":878,"A":{"X":-35.021,"Y":521.004,"Z":-280.2,"ID":0,"Active":true},"B":{"X":-25.739,"Y":521.004,"Z":-270.905,"ID":1,"Active":true},"C":{"X":-34.999,"Y":521.004,"Z":-261.825,"ID":2,"Active":true},"D":{"X":-44.364,"Y":521.004,"Z":-270.939,"ID":3,"Active":true},"One":{"X":-15.903,"Y":521.004,"Z":-289.775,"ID":4,"Active":true},"Two":{"X":-16.384,"Y":521.004,"Z":-252.264,"ID":5,"Active":true},"Three":{"X":-53.594,"Y":521.004,"Z":-252.188,"ID":6,"Active":true},"Four":{"X":-53.593,"Y":521.004,"Z":-288.41,"ID":7,"Active":true}}
+{"Name":"Boss 2: Gladiator of Sil'dih","MapID":878,"A":{"X":-35.021,"Y":521.004,"Z":-280.2,"ID":0,"Active":true},"B":{"X":-25.739,"Y":521.004,"Z":-270.905,"ID":1,"Active":true},"C":{"X":-34.999,"Y":521.004,"Z":-261.825,"ID":2,"Active":true},"D":{"X":-44.364,"Y":521.004,"Z":-270.939,"ID":3,"Active":true},"One":{"X":-15.903,"Y":521.004,"Z":-289.775,"ID":4,"Active":true},"Two":{"X":-16.384,"Y":521.004,"Z":-252.264,"ID":5,"Active":true},"Three":{"X":-53.594,"Y":521.004,"Z":-252.188,"ID":6,"Active":true},"Four":{"X":-53.593,"Y":521.004,"Z":-288.41,"ID":7,"Active":true}}
 ```
 
 ![](https://i.imgur.com/nKmozOb.png)
 
-### Boss 3: Shadowhunter Zeless Gah (JP Banishment) 
+### Shadowhunter Zeless Gah (JP Banishment) 
 ```json
 {"Name":"Another Sil'dihn Subterrane - Zeless Gah","MapID":878,"A":{"X":288.822,"Y":533.0,"Z":-124.562,"ID":0,"Active":true},"B":{"X":303.942,"Y":533.0,"Z":-105.04,"ID":1,"Active":true},"C":{"X":289.144,"Y":533.0,"Z":-85.7,"ID":2,"Active":true},"D":{"X":274.17,"Y":533.0,"Z":-104.943,"ID":3,"Active":true},"One":{"X":282.623,"Y":533.0,"Z":-117.033,"ID":4,"Active":true},"Two":{"X":0.0,"Y":0.0,"Z":0.0,"ID":5,"Active":false},"Three":{"X":295.043,"Y":533.0,"Z":-96.413,"ID":6,"Active":true},"Four":{"X":0.0,"Y":0.0,"Z":0.0,"ID":7,"Active":false}}
 ```
@@ -23,7 +23,7 @@
 
 ## Another Mount Rokkon & Another Mount Rokkon (Savage) 
 
-### Boss 1:
+### Shishio
 ```json
 {"Name":"AMR 1 cleaned","MapID":947,"A":{"X":0.0,"Y":0.0,"Z":-112.5,"ID":0,"Active":true},"B":{"X":12.5,"Y":0.0,"Z":-100.0,"ID":1,"Active":true},"C":{"X":0.0,"Y":0.0,"Z":-87.5,"ID":2,"Active":true},"D":{"X":-12.5,"Y":0.0,"Z":-100.0,"ID":3,"Active":true},"One":{"X":12.5,"Y":0.0,"Z":-112.5,"ID":4,"Active":true},"Two":{"X":12.5,"Y":0.0,"Z":-87.5,"ID":5,"Active":true},"Three":{"X":-12.5,"Y":0.0,"Z":-87.5,"ID":6,"Active":true},"Four":{"X":-12.5,"Y":0.0,"Z":-112.5,"ID":7,"Active":true}}
 ```
@@ -37,7 +37,7 @@ see video: [https://www.youtube.com/watch?v=3HItOmXk0AA](https://www.youtube.com
 ```
 ![](https://i.ibb.co/JsWG9Dx/Screenshot-2024-09-03-003143.png)
 
-### Boss 2:
+### Gorai the Uncaged
 
 ```json
 {"Name":"AMR 2 - cleaned","MapID":947,"A":{"X":300.0,"Y":7.0,"Z":-139.0,"ID":0,"Active":true},"B":{"X":319.0,"Y":7.0,"Z":-120.0,"ID":1,"Active":true},"C":{"X":300.0,"Y":7.0,"Z":-101.0,"ID":2,"Active":true},"D":{"X":281.0,"Y":7.0,"Z":-120.0,"ID":3,"Active":true},"One":{"X":300.0,"Y":7.0,"Z":-124.0,"ID":4,"Active":true},"Two":{"X":319.0,"Y":7.0,"Z":-139.0,"ID":5,"Active":true},"Three":{"X":281.0,"Y":7.0,"Z":-139.0,"ID":6,"Active":true},"Four":{"X":319.0,"Y":7.0,"Z":-101.0,"ID":7,"Active":true}}
@@ -45,8 +45,28 @@ see video: [https://www.youtube.com/watch?v=3HItOmXk0AA](https://www.youtube.com
 ![](https://i.ibb.co/jr8rzYv/Screenshot-2024-09-03-002937.png)
 
 
-### Boss 3:
+### Moko the Restless
 ```json
 {"Name":"AMR 3","MapID":947,"A":{"X":-200.0,"Y":-195.0,"Z":-13.0,"ID":0,"Active":true},"B":{"X":-187.0,"Y":-195.0,"Z":0.0,"ID":1,"Active":true},"C":{"X":-200.0,"Y":-195.0,"Z":13.0,"ID":2,"Active":true},"D":{"X":-213.0,"Y":-195.0,"Z":0.0,"ID":3,"Active":true},"One":{"X":-200.0,"Y":-195.0,"Z":-18.5,"ID":4,"Active":true},"Two":{"X":-181.5,"Y":-195.0,"Z":0.0,"ID":5,"Active":true},"Three":{"X":-200.0,"Y":-195.0,"Z":18.5,"ID":6,"Active":true},"Four":{"X":-218.5,"Y":-195.0,"Z":0.0,"ID":7,"Active":true}}
 ```
 ![](https://i.ibb.co/x2Q1nS0/Screenshot-2024-09-03-003130.png)
+
+
+
+
+## Another Aloalo Island & Another Aloalo Island (Savage) 
+
+### Ketuduke Colour Pairs
+```json
+{"Name":"Another Aloalo Island (Savage)","MapID":979,"A":{"X":-0.075,"Y":0.0,"Z":-10.005,"ID":0,"Active":true},"B":{"X":9.987,"Y":0.0,"Z":-0.064,"ID":1,"Active":true},"C":{"X":0.003,"Y":0.0,"Z":9.987,"ID":2,"Active":true},"D":{"X":-10.159,"Y":0.0,"Z":-0.523,"ID":3,"Active":true},"One":{"X":-10.003,"Y":0.0,"Z":-10.067,"ID":4,"Active":true},"Two":{"X":9.998,"Y":0.0,"Z":-9.847,"ID":5,"Active":true},"Three":{"X":10.043,"Y":0.0,"Z":9.942,"ID":6,"Active":true},"Four":{"X":-9.998,"Y":0.0,"Z":9.958,"ID":7,"Active":true}}
+```
+![image](https://github.com/user-attachments/assets/67609dee-ef7e-4551-83f3-3edcd263588f)
+
+
+### The Lala (only 1 North) & Statice (A North plus Intermission Colours)
+```json
+{"Name":"Another Aloalo Island","MapID":979,"A":{"X":-199.837,"Y":-200.0,"Z":-18.576,"ID":0,"Active":true},"B":{"X":-187.832,"Y":-200.0,"Z":-14.477,"ID":1,"Active":true},"C":{"X":0.0,"Y":0.0,"Z":0.0,"ID":2,"Active":false},"D":{"X":-188.057,"Y":-200.0,"Z":14.319,"ID":3,"Active":true},"One":{"X":200.354,"Y":-300.0,"Z":-16.325,"ID":4,"Active":true},"Two":{"X":-212.07,"Y":-200.0,"Z":13.904,"ID":5,"Active":true},"Three":{"X":0.0,"Y":0.0,"Z":0.0,"ID":6,"Active":false},"Four":{"X":-211.5,"Y":-200.0,"Z":-14.109,"ID":7,"Active":true}}
+```
+![image](https://github.com/user-attachments/assets/13f6a3f4-008b-40cf-8892-1891f4f6fd80)
+
+
