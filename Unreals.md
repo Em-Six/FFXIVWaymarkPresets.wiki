@@ -43,3 +43,8 @@
 ```
 ![image](https://github.com/user-attachments/assets/84146f99-1989-4a56-afed-1a824bb5f482)
 
+## The Wreath of Snakes (Unreal)
+```json
+{"Name":"Standard","MapID":1042,"A":{"X":100.0,"Y":0.0,"Z":84.0,"ID":0,"Active":true},"B":{"X":116.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":116.0,"ID":2,"Active":true},"D":{"X":84.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":88.69,"Y":0.0,"Z":88.69,"ID":7,"Active":true},"Two":{"X":111.31,"Y":0.0,"Z":88.69,"ID":4,"Active":true},"Three":{"X":111.31,"Y":0.0,"Z":111.31,"ID":5,"Active":true},"Four":{"X":88.69,"Y":0.0,"Z":111.31,"ID":6,"Active":true}}
+```
+![image](https://github.com/user-attachments/assets/a9098c01-ae4c-4228-b655-a319792832d6)
