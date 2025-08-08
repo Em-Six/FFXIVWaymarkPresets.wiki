@@ -43,3 +43,12 @@
 ```
 ![image](https://github.com/user-attachments/assets/30078e4c-1e72-4c8a-9c10-1473db460a7e)
 
+
+## The Minstrel's Ballad: Necron's Embrace (Extreme)
+
+### Clockspots (Grand Cross color pairs)
+```json
+{"Name":"Clockspots","MapID":1062,"A":{"X":100.0,"Y":0.0,"Z":91.0,"ID":0,"Active":true},"B":{"X":109.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":109.0,"ID":2,"Active":true},"D":{"X":91.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":93.64,"Y":0.0,"Z":93.64,"ID":7,"Active":true},"Two":{"X":106.36,"Y":0.0,"Z":93.64,"ID":4,"Active":true},"Three":{"X":106.36,"Y":0.0,"Z":106.36,"ID":5,"Active":true},"Four":{"X":93.64,"Y":0.0,"Z":106.36,"ID":6,"Active":true}}
+```
+![image](https://github.com/user-attachments/assets/a883387a-cd96-479e-b4f3-482ed15ad80d)
+
