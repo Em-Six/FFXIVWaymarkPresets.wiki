@@ -52,3 +52,10 @@
 ```
 ![image](https://github.com/user-attachments/assets/a883387a-cd96-479e-b4f3-482ed15ad80d)
 
+### Edges (Outer edges of numbers are aligned with mechanics)
+```json
+{"Name":"Edges","MapID":1062,"A":{"X":100.0,"Y":0.0,"Z":91.0,"ID":0,"Active":true},"B":{"X":109.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":109.0,"ID":2,"Active":true},"D":{"X":91.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":95.0,"Y":0.0,"Z":86.5,"ID":4,"Active":true},"Two":{"X":105.0,"Y":0.0,"Z":86.5,"ID":5,"Active":true},"Three":{"X":105.0,"Y":0.0,"Z":106.0,"ID":6,"Active":true},"Four":{"X":95.0,"Y":0.0,"Z":106.0,"ID":7,"Active":true}}
+```
+![image](https://github.com/user-attachments/assets/c45feaec-932f-43b4-b9c7-94d96b220384)
+
+
