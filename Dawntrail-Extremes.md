@@ -63,3 +63,9 @@
 {"Name":"JP","MapID":1062,"A":{"X":100.0,"Y":0.0,"Z":92.0,"ID":0,"Active":true},"B":{"X":108.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":108.0,"ID":2,"Active":true},"D":{"X":92.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":95.0,"Y":0.0,"Z":86.5,"ID":4,"Active":true},"Two":{"X":105.0,"Y":0.0,"Z":86.5,"ID":5,"Active":true},"Three":{"X":103.0,"Y":0.0,"Z":92.0,"ID":6,"Active":true},"Four":{"X":97.0,"Y":0.0,"Z":92.0,"ID":7,"Active":true}}
 ```
 ![image](https://github.com/user-attachments/assets/085f7dc0-25c8-4b71-a8bc-700f61de0c8b)
+
+### Four Seasons
+```json
+{"Name":"Four Seasons","MapID":1062,"A":{"X":83.25,"Y":0.0,"Z":92.0,"ID":0,"Active":true},"B":{"X":116.75,"Y":0.0,"Z":92.0,"ID":1,"Active":true},"C":{"X":108.0,"Y":0.0,"Z":98.0,"ID":2,"Active":true},"D":{"X":92.0,"Y":0.0,"Z":98.0,"ID":3,"Active":true},"One":{"X":95.0,"Y":0.0,"Z":86.0,"ID":4,"Active":true},"Two":{"X":105.0,"Y":0.0,"Z":86.0,"ID":5,"Active":true},"Three":{"X":102.2,"Y":0.0,"Z":92.667,"ID":6,"Active":true},"Four":{"X":97.8,"Y":0.0,"Z":92.674,"ID":7,"Active":true}}
+```
+![image](https://github.com/user-attachments/assets/10cc0fcb-781c-4aa2-84bb-e47ecf35ebb9)
