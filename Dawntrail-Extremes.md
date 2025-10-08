@@ -69,3 +69,12 @@
 {"Name":"Four Seasons","MapID":1062,"A":{"X":83.25,"Y":0.0,"Z":92.0,"ID":0,"Active":true},"B":{"X":116.75,"Y":0.0,"Z":92.0,"ID":1,"Active":true},"C":{"X":108.0,"Y":0.0,"Z":98.0,"ID":2,"Active":true},"D":{"X":92.0,"Y":0.0,"Z":98.0,"ID":3,"Active":true},"One":{"X":95.0,"Y":0.0,"Z":86.0,"ID":4,"Active":true},"Two":{"X":105.0,"Y":0.0,"Z":86.0,"ID":5,"Active":true},"Three":{"X":102.2,"Y":0.0,"Z":92.667,"ID":6,"Active":true},"Four":{"X":97.8,"Y":0.0,"Z":92.674,"ID":7,"Active":true}}
 ```
 ![image](https://github.com/user-attachments/assets/10cc0fcb-781c-4aa2-84bb-e47ecf35ebb9)
+
+
+## The Windward Wilds (Extreme)
+### Standard
+```json
+{"Name":"Clocks","MapID":1044,"A":{"X":100.0,"Y":0.0,"Z":83.0,"ID":0,"Active":true},"B":{"X":117.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":117.0,"ID":2,"Active":true},"D":{"X":83.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":88.0,"Y":0.0,"Z":88.0,"ID":4,"Active":true},"Two":{"X":112.0,"Y":0.0,"Z":88.0,"ID":5,"Active":true},"Three":{"X":112.0,"Y":0.0,"Z":112.0,"ID":6,"Active":true},"Four":{"X":88.0,"Y":0.0,"Z":112.0,"ID":7,"Active":true}}
+```
+
+![Standard](https://i.imgur.com/Az9ArhI.png)
