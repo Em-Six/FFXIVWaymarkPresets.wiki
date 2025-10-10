@@ -74,7 +74,7 @@
 ## The Windward Wilds (Extreme)
 ### Standard
 ```json
-{"Name":"Clocks","MapID":1044,"A":{"X":100.0,"Y":0.0,"Z":83.0,"ID":0,"Active":true},"B":{"X":117.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":117.0,"ID":2,"Active":true},"D":{"X":83.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":88.0,"Y":0.0,"Z":88.0,"ID":4,"Active":true},"Two":{"X":112.0,"Y":0.0,"Z":88.0,"ID":5,"Active":true},"Three":{"X":112.0,"Y":0.0,"Z":112.0,"ID":6,"Active":true},"Four":{"X":88.0,"Y":0.0,"Z":112.0,"ID":7,"Active":true}}
+{"Name":"Clocks","MapID":1044,"A":{"X":100.0,"Y":0.0,"Z":82.0,"ID":0,"Active":true},"B":{"X":118.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":118.0,"ID":2,"Active":true},"D":{"X":82.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":87.0,"Y":0.0,"Z":87.0,"ID":4,"Active":true},"Two":{"X":113.0,"Y":0.0,"Z":87.0,"ID":5,"Active":true},"Three":{"X":113.0,"Y":0.0,"Z":113.0,"ID":6,"Active":true},"Four":{"X":87.0,"Y":0.0,"Z":113.0,"ID":7,"Active":true}}
 ```
 
 ![Standard](https://i.imgur.com/Az9ArhI.png)
