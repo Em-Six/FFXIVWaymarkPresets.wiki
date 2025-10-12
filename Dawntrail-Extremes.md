@@ -72,9 +72,14 @@
 
 
 ## The Windward Wilds (Extreme)
-### Standard
+### Wall Clocks
 ```json
 {"Name":"Clocks","MapID":1044,"A":{"X":100.0,"Y":0.0,"Z":82.0,"ID":0,"Active":true},"B":{"X":118.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":118.0,"ID":2,"Active":true},"D":{"X":82.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":87.0,"Y":0.0,"Z":87.0,"ID":4,"Active":true},"Two":{"X":113.0,"Y":0.0,"Z":87.0,"ID":5,"Active":true},"Three":{"X":113.0,"Y":0.0,"Z":113.0,"ID":6,"Active":true},"Four":{"X":87.0,"Y":0.0,"Z":113.0,"ID":7,"Active":true}}
 ```
-
 ![Standard](https://i.imgur.com/Az9ArhI.png)
+
+### DPS Tower Markers
+```json
+{"Name":"DPS Tower Markers","MapID":1044,"A":{"X":100.0,"Y":0.0,"Z":82.0,"ID":0,"Active":true},"B":{"X":118.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":118.0,"ID":2,"Active":true},"D":{"X":82.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":92.0,"Y":0.0,"Z":92.0,"ID":4,"Active":true},"Two":{"X":108.0,"Y":0.0,"Z":92.0,"ID":5,"Active":true},"Three":{"X":108.0,"Y":0.0,"Z":108.0,"ID":6,"Active":true},"Four":{"X":92.0,"Y":0.0,"Z":108.0,"ID":7,"Active":true}}
+```
+![Standard](https://i.imgur.com/Pu6KCm9.png)
