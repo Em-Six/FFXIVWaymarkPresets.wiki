@@ -8,6 +8,7 @@ Please be aware that of course, there are many different strats for every fight 
 ### Dawntrail
 * [AAC Cruiserweight Tier (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/AAC-Cruiserweight-Tier-(Savage))
 * [AAC Light-heavyweight Tier (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/AAC-Light-heavyweight-Tier-(Savage))
+* [AAC Heavyweight (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/AAC-Heavyweight-Tier-(Savage))
 * [Chaotic Alliance Raid](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Chaotic)
 * [Extremes](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Dawntrail-Extremes)
 
