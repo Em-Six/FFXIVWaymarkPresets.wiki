@@ -32,6 +32,7 @@
 
 ### P2 Standard
 ```json
-{"Name":"P2","MapID":1075,"A":{"X":100.0,"Y":0.0,"Z":85.0,"ID":0,"Active":true},"B":{"X":115.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":115.0,"ID":2,"Active":true},"D":{"X":85.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":90.0,"Y":0.0,"Z":90.0,"ID":4,"Active":true},"Two":{"X":110.0,"Y":0.0,"Z":90.0,"ID":5,"Active":true},"Three":{"X":110.0,"Y":0.0,"Z":110.0,"ID":6,"Active":true},"Four":{"X":90.0,"Y":0.0,"Z":110.0,"ID":7,"Active":true}}
+{"Name":"P2","MapID":1075,"A":{"X":100.0,"Y":0.0,"Z":77.5,"ID":0,"Active":true},"B":{"X":122.5,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":122.5,"ID":2,"Active":true},"D":{"X":77.5,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":85.0,"Y":0.0,"Z":85.0,"ID":4,"Active":true},"Two":{"X":115.0,"Y":0.0,"Z":85.0,"ID":5,"Active":true},"Three":{"X":115.0,"Y":0.0,"Z":115.0,"ID":6,"Active":true},"Four":{"X":85.0,"Y":0.0,"Z":115.0,"ID":7,"Active":true}}
 ```
-<img width="318" height="318" alt="image" src="https://github.com/user-attachments/assets/172a7df2-9ce2-4b2b-8444-99797add4d08" />
+<img width="319" height="322" alt="image" src="https://github.com/user-attachments/assets/8f2bd193-88aa-496d-9a69-e6b365ac286d" />
+
