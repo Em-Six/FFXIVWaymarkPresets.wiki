@@ -75,19 +75,29 @@ see video: [https://www.youtube.com/watch?v=3HItOmXk0AA](https://www.youtube.com
 Markers from NA's Pastebin https://pastebin.com/DpQmtAJC
 
 ### Darya
+
 ```json
-{"Name":"Darya","MapID":1079,"A":{"X":375.0,"Y":-29.5,"Z":514.0,"ID":0,"Active":true},"B":{"X":391.0,"Y":-29.5,"Z":530.0,"ID":1,"Active":true},"C":{"X":375.0,"Y":-29.5,"Z":546.0,"ID":2,"Active":true},"D":{"X":359.0,"Y":-29.5,"Z":530.0,"ID":3,"Active":true},"One":{"X":359.0,"Y":-29.5,"Z":514.0,"ID":4,"Active":true},"Two":{"X":391.0,"Y":-29.5,"Z":514.0,"ID":5,"Active":true},"Three":{"X":391.0,"Y":-29.5,"Z":546.0,"ID":6,"Active":true},"Four":{"X":359.0,"Y":-29.5,"Z":546.0,"ID":7,"Active":true}}```
+{"Name":"Darya","MapID":1079,"A":{"X":375.0,"Y":-29.5,"Z":514.0,"ID":0,"Active":true},"B":{"X":391.0,"Y":-29.5,"Z":530.0,"ID":1,"Active":true},"C":{"X":375.0,"Y":-29.5,"Z":546.0,"ID":2,"Active":true},"D":{"X":359.0,"Y":-29.5,"Z":530.0,"ID":3,"Active":true},"One":{"X":359.0,"Y":-29.5,"Z":514.0,"ID":4,"Active":true},"Two":{"X":391.0,"Y":-29.5,"Z":514.0,"ID":5,"Active":true},"Three":{"X":391.0,"Y":-29.5,"Z":546.0,"ID":6,"Active":true},"Four":{"X":359.0,"Y":-29.5,"Z":546.0,"ID":7,"Active":true}}
+```
+
 ![image](https://i.ibb.co/1f51488F/image.png)
  
 ### Swordmaster
+
 ```json 
-{"Name":"Swordmaster","MapID":1079,"A":{"X":170.0,"Y":-16.0,"Z":-822.0,"ID":0,"Active":true},"B":{"X":121.186,"Y":-29.499,"Z":-689.253,"ID":1,"Active":true},"C":{"X":170.0,"Y":-16.0,"Z":-808.0,"ID":2,"Active":true},"D":{"X":170.0,"Y":-16.0,"Z":-815.0,"ID":3,"Active":true},"One":{"X":163.0,"Y":-16.0,"Z":-830.0,"ID":4,"Active":true},"Two":{"X":177.0,"Y":-16.0,"Z":-830.0,"ID":5,"Active":true},"Three":{"X":177.0,"Y":-16.0,"Z":-798.0,"ID":6,"Active":true},"Four":{"X":163.0,"Y":-16.0,"Z":-798.0,"ID":7,"Active":true}}```
+{"Name":"Swordmaster","MapID":1079,"A":{"X":170.0,"Y":-16.0,"Z":-822.0,"ID":0,"Active":true},"B":{"X":121.186,"Y":-29.499,"Z":-689.253,"ID":1,"Active":true},"C":{"X":170.0,"Y":-16.0,"Z":-808.0,"ID":2,"Active":true},"D":{"X":170.0,"Y":-16.0,"Z":-815.0,"ID":3,"Active":true},"One":{"X":163.0,"Y":-16.0,"Z":-830.0,"ID":4,"Active":true},"Two":{"X":177.0,"Y":-16.0,"Z":-830.0,"ID":5,"Active":true},"Three":{"X":177.0,"Y":-16.0,"Z":-798.0,"ID":6,"Active":true},"Four":{"X":163.0,"Y":-16.0,"Z":-798.0,"ID":7,"Active":true}}
+```
+
 ![image](https://i.ibb.co/BpQzHtW/image.png)
  
 ### Pari
+
 ```json
-{"Name":"Pari","MapID":1079,"A":{"X":-760.0,"Y":-54.0,"Z":-820.0,"ID":0,"Active":true},"B":{"X":-745.0,"Y":-54.0,"Z":-805.0,"ID":1,"Active":true},"C":{"X":-760.0,"Y":-54.0,"Z":-790.0,"ID":2,"Active":true},"D":{"X":-775.0,"Y":-54.0,"Z":-805.0,"ID":3,"Active":true},"One":{"X":-775.0,"Y":-54.0,"Z":-820.0,"ID":4,"Active":true},"Two":{"X":-745.0,"Y":-54.0,"Z":-820.0,"ID":5,"Active":true},"Three":{"X":-745.0,"Y":-54.0,"Z":-790.0,"ID":6,"Active":true},"Four":{"X":-775.0,"Y":-54.0,"Z":-790.0,"ID":7,"Active":true}}```
+{"Name":"Pari","MapID":1079,"A":{"X":-760.0,"Y":-54.0,"Z":-820.0,"ID":0,"Active":true},"B":{"X":-745.0,"Y":-54.0,"Z":-805.0,"ID":1,"Active":true},"C":{"X":-760.0,"Y":-54.0,"Z":-790.0,"ID":2,"Active":true},"D":{"X":-775.0,"Y":-54.0,"Z":-805.0,"ID":3,"Active":true},"One":{"X":-775.0,"Y":-54.0,"Z":-820.0,"ID":4,"Active":true},"Two":{"X":-745.0,"Y":-54.0,"Z":-820.0,"ID":5,"Active":true},"Three":{"X":-745.0,"Y":-54.0,"Z":-790.0,"ID":6,"Active":true},"Four":{"X":-775.0,"Y":-54.0,"Z":-790.0,"ID":7,"Active":true}}
+```
+
 ![image](https://i.ibb.co/rRBZ8w55/image.png)
+
 
 
 
