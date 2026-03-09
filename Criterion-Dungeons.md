@@ -17,7 +17,6 @@
 ```json
 {"Name":"Another Sil'dihn Subterrane - Zeless Gah","MapID":878,"A":{"X":288.822,"Y":533.0,"Z":-124.562,"ID":0,"Active":true},"B":{"X":303.942,"Y":533.0,"Z":-105.04,"ID":1,"Active":true},"C":{"X":289.144,"Y":533.0,"Z":-85.7,"ID":2,"Active":true},"D":{"X":274.17,"Y":533.0,"Z":-104.943,"ID":3,"Active":true},"One":{"X":282.623,"Y":533.0,"Z":-117.033,"ID":4,"Active":true},"Two":{"X":0.0,"Y":0.0,"Z":0.0,"ID":5,"Active":false},"Three":{"X":295.043,"Y":533.0,"Z":-96.413,"ID":6,"Active":true},"Four":{"X":0.0,"Y":0.0,"Z":0.0,"ID":7,"Active":false}}
 ```
-
 ![](https://i.ibb.co/TqdwTJJ/Screenshot-2023-05-28-230346.png)
 
 
@@ -49,7 +48,8 @@ see video: [https://www.youtube.com/watch?v=3HItOmXk0AA](https://www.youtube.com
 ```json
 {"Name":"AMR 3","MapID":947,"A":{"X":-200.0,"Y":-195.0,"Z":-13.0,"ID":0,"Active":true},"B":{"X":-187.0,"Y":-195.0,"Z":0.0,"ID":1,"Active":true},"C":{"X":-200.0,"Y":-195.0,"Z":13.0,"ID":2,"Active":true},"D":{"X":-213.0,"Y":-195.0,"Z":0.0,"ID":3,"Active":true},"One":{"X":-200.0,"Y":-195.0,"Z":-18.5,"ID":4,"Active":true},"Two":{"X":-181.5,"Y":-195.0,"Z":0.0,"ID":5,"Active":true},"Three":{"X":-200.0,"Y":-195.0,"Z":18.5,"ID":6,"Active":true},"Four":{"X":-218.5,"Y":-195.0,"Z":0.0,"ID":7,"Active":true}}
 ```
-![](https://i.ibb.co/x2Q1nS0/Screenshot-2024-09-03-003130.png)
+<img width="337" height="323" alt="image" src="https://github.com/user-attachments/assets/eae02985-0fdf-4711-b0a1-0311c8207700" />
+
 
 
 
@@ -79,15 +79,14 @@ Markers from NA's Pastebin https://pastebin.com/DpQmtAJC
 ```json
 {"Name":"Darya","MapID":1079,"A":{"X":375.0,"Y":-29.5,"Z":514.0,"ID":0,"Active":true},"B":{"X":391.0,"Y":-29.5,"Z":530.0,"ID":1,"Active":true},"C":{"X":375.0,"Y":-29.5,"Z":546.0,"ID":2,"Active":true},"D":{"X":359.0,"Y":-29.5,"Z":530.0,"ID":3,"Active":true},"One":{"X":359.0,"Y":-29.5,"Z":514.0,"ID":4,"Active":true},"Two":{"X":391.0,"Y":-29.5,"Z":514.0,"ID":5,"Active":true},"Three":{"X":391.0,"Y":-29.5,"Z":546.0,"ID":6,"Active":true},"Four":{"X":359.0,"Y":-29.5,"Z":546.0,"ID":7,"Active":true}}
 ```
+<img width="336" height="318" alt="image" src="https://github.com/user-attachments/assets/4da129d1-7cac-4129-8257-bc6de32ff9e5" />
 
-![image](https://i.ibb.co/1f51488F/image.png)
  
 ### Swordmaster
 
 ```json 
 {"Name":"Swordmaster","MapID":1079,"A":{"X":170.0,"Y":-16.0,"Z":-822.0,"ID":0,"Active":true},"B":{"X":121.186,"Y":-29.499,"Z":-689.253,"ID":1,"Active":true},"C":{"X":170.0,"Y":-16.0,"Z":-808.0,"ID":2,"Active":true},"D":{"X":170.0,"Y":-16.0,"Z":-815.0,"ID":3,"Active":true},"One":{"X":163.0,"Y":-16.0,"Z":-830.0,"ID":4,"Active":true},"Two":{"X":177.0,"Y":-16.0,"Z":-830.0,"ID":5,"Active":true},"Three":{"X":177.0,"Y":-16.0,"Z":-798.0,"ID":6,"Active":true},"Four":{"X":163.0,"Y":-16.0,"Z":-798.0,"ID":7,"Active":true}}
 ```
-
 ![image](https://i.ibb.co/BpQzHtW/image.png)
  
 ### Pari
@@ -97,7 +96,6 @@ Corner Uptime
 ```json
 {"Name":"Pari corner uptime","MapID":1079,"A":{"X":-760.0,"Y":-54.0,"Z":-815.0,"ID":0,"Active":true},"B":{"X":-750.0,"Y":-54.0,"Z":-805.0,"ID":1,"Active":true},"C":{"X":-760.0,"Y":-54.0,"Z":-795.0,"ID":2,"Active":true},"D":{"X":-770.0,"Y":-54.0,"Z":-805.0,"ID":3,"Active":true},"One":{"X":-769.0,"Y":-54.0,"Z":-824.0,"ID":4,"Active":true},"Two":{"X":-751.0,"Y":-54.0,"Z":-824.0,"ID":5,"Active":true},"Three":{"X":-751.0,"Y":-54.0,"Z":-786.0,"ID":6,"Active":true},"Four":{"X":-769.0,"Y":-54.0,"Z":-786.0,"ID":7,"Active":true}}
 ```
-
 <img width="337" height="329" alt="image" src="https://github.com/user-attachments/assets/6d84609c-d991-4d8b-a145-98acf401dda8" />
 
 Braindead Spurning
@@ -105,7 +103,6 @@ Braindead Spurning
 ```json
 {"Name":"Pari BD spurning","MapID":1079,"A":{"X":-760.0,"Y":-54.0,"Z":-820.0,"ID":0,"Active":true},"B":{"X":-745.0,"Y":-54.0,"Z":-805.0,"ID":1,"Active":true},"C":{"X":-760.0,"Y":-54.0,"Z":-790.0,"ID":2,"Active":true},"D":{"X":-775.0,"Y":-54.0,"Z":-805.0,"ID":3,"Active":true},"One":{"X":-745.0,"Y":-54.0,"Z":-820.0,"ID":4,"Active":true},"Two":{"X":-745.0,"Y":-54.0,"Z":-790.0,"ID":5,"Active":true},"Three":{"X":-775.0,"Y":-54.0,"Z":-790.0,"ID":6,"Active":true},"Four":{"X":-775.0,"Y":-54.0,"Z":-820.0,"ID":7,"Active":true}}
 ```
-
 <img width="330" height="321" alt="image" src="https://github.com/user-attachments/assets/08cb019a-6265-4449-b7d2-2998d62d81ed" />
 
 
