@@ -92,11 +92,23 @@ Markers from NA's Pastebin https://pastebin.com/DpQmtAJC
  
 ### Pari
 
+Corner Uptime
+
 ```json
-{"Name":"Pari","MapID":1079,"A":{"X":-760.0,"Y":-54.0,"Z":-820.0,"ID":0,"Active":true},"B":{"X":-745.0,"Y":-54.0,"Z":-805.0,"ID":1,"Active":true},"C":{"X":-760.0,"Y":-54.0,"Z":-790.0,"ID":2,"Active":true},"D":{"X":-775.0,"Y":-54.0,"Z":-805.0,"ID":3,"Active":true},"One":{"X":-775.0,"Y":-54.0,"Z":-820.0,"ID":4,"Active":true},"Two":{"X":-745.0,"Y":-54.0,"Z":-820.0,"ID":5,"Active":true},"Three":{"X":-745.0,"Y":-54.0,"Z":-790.0,"ID":6,"Active":true},"Four":{"X":-775.0,"Y":-54.0,"Z":-790.0,"ID":7,"Active":true}}
+{"Name":"Pari corner uptime","MapID":1079,"A":{"X":-760.0,"Y":-54.0,"Z":-815.0,"ID":0,"Active":true},"B":{"X":-750.0,"Y":-54.0,"Z":-805.0,"ID":1,"Active":true},"C":{"X":-760.0,"Y":-54.0,"Z":-795.0,"ID":2,"Active":true},"D":{"X":-770.0,"Y":-54.0,"Z":-805.0,"ID":3,"Active":true},"One":{"X":-769.0,"Y":-54.0,"Z":-824.0,"ID":4,"Active":true},"Two":{"X":-751.0,"Y":-54.0,"Z":-824.0,"ID":5,"Active":true},"Three":{"X":-751.0,"Y":-54.0,"Z":-786.0,"ID":6,"Active":true},"Four":{"X":-769.0,"Y":-54.0,"Z":-786.0,"ID":7,"Active":true}}
 ```
 
-![image](https://i.ibb.co/rRBZ8w55/image.png)
+<img width="337" height="329" alt="image" src="https://github.com/user-attachments/assets/6d84609c-d991-4d8b-a145-98acf401dda8" />
+
+Braindead Spurning
+
+```json
+{"Name":"Pari BD spurning","MapID":1079,"A":{"X":-760.0,"Y":-54.0,"Z":-820.0,"ID":0,"Active":true},"B":{"X":-745.0,"Y":-54.0,"Z":-805.0,"ID":1,"Active":true},"C":{"X":-760.0,"Y":-54.0,"Z":-790.0,"ID":2,"Active":true},"D":{"X":-775.0,"Y":-54.0,"Z":-805.0,"ID":3,"Active":true},"One":{"X":-745.0,"Y":-54.0,"Z":-820.0,"ID":4,"Active":true},"Two":{"X":-745.0,"Y":-54.0,"Z":-790.0,"ID":5,"Active":true},"Three":{"X":-775.0,"Y":-54.0,"Z":-790.0,"ID":6,"Active":true},"Four":{"X":-775.0,"Y":-54.0,"Z":-820.0,"ID":7,"Active":true}}
+```
+
+<img width="330" height="321" alt="image" src="https://github.com/user-attachments/assets/08cb019a-6265-4449-b7d2-2998d62d81ed" />
+
+
 
 
 
