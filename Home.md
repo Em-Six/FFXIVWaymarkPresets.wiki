@@ -13,6 +13,7 @@ Please be aware that of course, there are many different strats for every fight 
 * [Dawntrail Extremes](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Dawntrail-Extremes)
 * [Chaotic Alliance Raid](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Chaotic)
 * [Quantum](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Quantum)
+* [Occult Crescent](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Occult-Crescent)
 
 ### Endwalker
 * [Anabaseios (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Anabaseios-(Savage))
