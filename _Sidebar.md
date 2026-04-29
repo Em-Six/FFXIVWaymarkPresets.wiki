@@ -9,6 +9,7 @@
 * [Dawntrail Extremes](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Dawntrail-Extremes)
 * [Chaotic Alliance Raids](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Chaotic)
 * [Quantum](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Quantum)
+* [Occult Crescent](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Occult-Crescent)
 ### Endwalker
 * [Anabaseios (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Anabaseios-(Savage))
 * [Abyssos (Savage)](https://github.com/Em-Six/FFXIVWaymarkPresets/wiki/Abyssos-(Savage))
