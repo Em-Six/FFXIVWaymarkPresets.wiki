@@ -83,3 +83,23 @@
 {"Name":"DPS Tower Markers","MapID":1044,"A":{"X":100.0,"Y":0.0,"Z":82.0,"ID":0,"Active":true},"B":{"X":118.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":118.0,"ID":2,"Active":true},"D":{"X":82.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":92.0,"Y":0.0,"Z":92.0,"ID":4,"Active":true},"Two":{"X":108.0,"Y":0.0,"Z":92.0,"ID":5,"Active":true},"Three":{"X":108.0,"Y":0.0,"Z":108.0,"ID":6,"Active":true},"Four":{"X":92.0,"Y":0.0,"Z":108.0,"ID":7,"Active":true}}
 ```
 ![Standard](https://i.imgur.com/Pu6KCm9.png)
+
+
+## Hell on Rails (Extreme)
+
+### Intermission Markers
+```json
+{
+  "Name": "(Stand Middle) Static Intermission",
+  "MapID": 1077,
+  "A": { "X": -400.0, "Y": -900.0, "Z": -404.75, "ID": 0, "Active": true },
+  "B": { "X": -395.5, "Y": -900.0, "Z": -400.0, "ID": 1, "Active": true },
+  "C": { "X": -400.0, "Y": -900.0, "Z": -395.5, "ID": 2, "Active": true },
+  "D": { "X": -404.75, "Y": -900.0, "Z": -400.0, "ID": 3, "Active": true },
+  "One": { "X": 0.0, "Y": 0.0, "Z": 0.0, "ID": 4, "Active": false },
+  "Two": { "X": 0.0, "Y": 0.0, "Z": 0.0, "ID": 5, "Active": false },
+  "Three": { "X": 0.0, "Y": 0.0, "Z": 0.0, "ID": 6, "Active": false },
+  "Four": { "X": 0.0, "Y": 0.0, "Z": 0.0, "ID": 7, "Active": false }
+}
+```
+![image](https://i.ibb.co/s9w00qSj/image.png)
