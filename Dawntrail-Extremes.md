@@ -103,3 +103,12 @@
 }
 ```
 ![image](https://i.ibb.co/s9w00qSj/image.png)
+
+
+## The Unmaking (Extreme)
+### Hector Clocks / Color Partners / Spread spots
+```json
+{"Name":"Hector Partner Color Clocks","MapID":1116,"A":{"X":100.0,"Y":0.0,"Z":90.0,"ID":0,"Active":true},"B":{"X":110.0,"Y":0.0,"Z":100.0,"ID":1,"Active":true},"C":{"X":100.0,"Y":0.0,"Z":110.0,"ID":2,"Active":true},"D":{"X":90.0,"Y":0.0,"Z":100.0,"ID":3,"Active":true},"One":{"X":94.0,"Y":0.0,"Z":94.0,"ID":4,"Active":true},"Two":{"X":106.0,"Y":0.0,"Z":94.0,"ID":5,"Active":true},"Three":{"X":106.0,"Y":0.0,"Z":106.0,"ID":6,"Active":true},"Four":{"X":94.0,"Y":0.0,"Z":106.0,"ID":7,"Active":true}}
+```
+
+![](https://ibb.co/qM0YJrs0)
